@@ -1413,7 +1413,6 @@ async function openPlayer(tag) {
       <div>
         <div class="player-hero-name">${tag}</div>
         ${alts.length ? `<div class="player-hero-alts">Also known as: ${alts.join(', ')}</div>` : ''}
-        ${rm && rm.signature_bonus >= 1 ? `<div class="prov-note">Includes a +${Math.round(rm.signature_bonus)} signature-wins bonus for beating higher-rated players.</div>` : ''}
         ${rm && rm.provisional ? `<div class="prov-note"><span class="badge badge-prov" style="margin-left:0">provisional</span> Not officially ranked yet: needs 2 qualifying events (Supernova counts as 2). Until then, the rating shown is judged only by results against officially ranked players (full rating: ${Math.round(rm.raw_rating)}).</div>` : ''}
         <div style="margin-top:0.75rem; display:flex; gap:0.5rem; flex-wrap:wrap;">${linkBtns}</div>
       </div>
