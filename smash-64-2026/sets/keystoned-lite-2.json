@@ -1,0 +1,898 @@
+[
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "Heather",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Finio",
+    "player_b": "Stee",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Waxy:Joe",
+    "player_b": "Kristoff",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fireblaster",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "dmolz",
+    "player_b": "Wiseacre",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "Stee",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Kristoff",
+    "player_b": "Heather",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Finio",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Waxy:Joe",
+    "player_b": "Wiseacre",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fireblaster",
+    "player_b": "dmolz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "Kristoff",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Stee",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Wiseacre",
+    "player_b": "Heather",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Finio",
+    "player_b": "dmolz",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fireblaster",
+    "player_b": "Waxy:Joe",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Wiseacre",
+    "player_b": "Kristoff",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "dmolz",
+    "player_b": "Stee",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fireblaster",
+    "player_b": "Heather",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Finio",
+    "player_b": "Waxy:Joe",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "Wiseacre",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "dmolz",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fireblaster",
+    "player_b": "Kristoff",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Waxy:Joe",
+    "player_b": "Stee",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Finio",
+    "player_b": "Heather",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fireblaster",
+    "player_b": "Wiseacre",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Waxy:Joe",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Finio",
+    "player_b": "Kristoff",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Stee",
+    "player_b": "Heather",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "dmolz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "Fireblaster",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "dmolz",
+    "player_b": "Waxy:Joe",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Finio",
+    "player_b": "Wiseacre",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Heather",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Stee",
+    "player_b": "Kristoff",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "Waxy:Joe",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Finio",
+    "player_b": "Fireblaster",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "dmolz",
+    "player_b": "Heather",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Wiseacre",
+    "player_b": "Stee",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Moosh_Da_Moosh",
+    "player_b": "Kristoff",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Lowww",
+    "player_b": "Finio",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Waxy:Joe",
+    "player_b": "Heather",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fireblaster",
+    "player_b": "Stee",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "dmolz",
+    "player_b": "Kristoff",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Wiseacre",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "JPX",
+    "player_b": "Apparition",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "MasterHandJob",
+    "player_b": "Rusty",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "The Yid",
+    "player_b": "Couchsachraga",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Miniohh!",
+    "player_b": "Razz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "Apparition",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Rusty",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "JPX",
+    "player_b": "Couchsachraga",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "MasterHandJob",
+    "player_b": "Razz",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "The Yid",
+    "player_b": "Miniohh!",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "Rusty",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Couchsachraga",
+    "player_b": "Apparition",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Razz",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Miniohh!",
+    "player_b": "JPX",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "MasterHandJob",
+    "player_b": "The Yid",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "Couchsachraga",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Razz",
+    "player_b": "Rusty",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Miniohh!",
+    "player_b": "Apparition",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "The Yid",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "JPX",
+    "player_b": "MasterHandJob",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "Razz",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Miniohh!",
+    "player_b": "Couchsachraga",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "The Yid",
+    "player_b": "Rusty",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "MasterHandJob",
+    "player_b": "Apparition",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "JPX",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Razz",
+    "player_b": "The Yid",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "MasterHandJob",
+    "player_b": "Couchsachraga",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "JPX",
+    "player_b": "Rusty",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Apparition",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "Miniohh!",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "The Yid",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Miniohh!",
+    "player_b": "MasterHandJob",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "JPX",
+    "player_b": "Razz",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Couchsachraga",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Rusty",
+    "player_b": "Apparition",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "MasterHandJob",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "JPX",
+    "player_b": "The Yid",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Miniohh!",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Razz",
+    "player_b": "Apparition",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Couchsachraga",
+    "player_b": "Rusty",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "KD3",
+    "player_b": "JPX",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "MasterHandJob",
+    "player_b": "JEJ",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "The Yid",
+    "player_b": "Apparition",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Miniohh!",
+    "player_b": "Rusty",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Razz",
+    "player_b": "Couchsachraga",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Lowww",
+    "player_b": "MasterHandJob",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "JPX",
+    "player_b": "dmolz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "KD3",
+    "player_b": "Fireblaster",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Finio",
+    "player_b": "Miniohh!",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "JPX",
+    "player_b": "Lowww",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "Finio",
+    "player_b": "KD3",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Winners Final",
+    "player_a": "JPX",
+    "player_b": "Finio",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Grand Final",
+    "player_a": "JPX",
+    "player_b": "KD3",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Razz",
+    "player_b": "Moosh_Da_Moosh",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Couchsachraga",
+    "player_b": "Wiseacre",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Waxy:Joe",
+    "player_b": "Rusty",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "The Yid",
+    "player_b": "Stee",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Miniohh!",
+    "player_b": "Razz",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Fireblaster",
+    "player_b": "Couchsachraga",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Waxy:Joe",
+    "player_b": "dmolz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "The Yid",
+    "player_b": "MasterHandJob",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Fireblaster",
+    "player_b": "Miniohh!",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Waxy:Joe",
+    "player_b": "The Yid",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "Lowww",
+    "player_b": "Fireblaster",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "KD3",
+    "player_b": "Waxy:Joe",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Semi-Final",
+    "player_a": "KD3",
+    "player_b": "Lowww",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Final",
+    "player_a": "KD3",
+    "player_b": "Finio",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  }
+]

@@ -1,0 +1,850 @@
+[
+  {
+    "round": "Pool A1",
+    "player_a": "mac jones",
+    "player_b": "JRoy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Chaos",
+    "player_b": "Donell",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Jonny 'Gumball' Gamble",
+    "player_b": "Brandon",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fray",
+    "player_b": "JRoy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "mac jones",
+    "player_b": "Brandon",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Jonny 'Gumball' Gamble",
+    "player_b": "Chaos",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fray",
+    "player_b": "Donell",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Brandon",
+    "player_b": "JRoy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "mac jones",
+    "player_b": "Chaos",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fray",
+    "player_b": "Brandon",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Jonny 'Gumball' Gamble",
+    "player_b": "Donell",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Chaos",
+    "player_b": "JRoy",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fray",
+    "player_b": "Jonny 'Gumball' Gamble",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Brandon",
+    "player_b": "Chaos",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "mac jones",
+    "player_b": "Donell",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fray",
+    "player_b": "Chaos",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "mac jones",
+    "player_b": "Jonny 'Gumball' Gamble",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "JRoy",
+    "player_b": "Donell",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Fray",
+    "player_b": "mac jones",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Jonny 'Gumball' Gamble",
+    "player_b": "JRoy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A1",
+    "player_a": "Brandon",
+    "player_b": "Donell",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Everest",
+    "player_b": "Jorg",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Koolst3r",
+    "player_b": "Bestest Pals",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "AFK797",
+    "player_b": "Eastea",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Jorg",
+    "player_b": "Inky",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Everest",
+    "player_b": "Eastea",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "AFK797",
+    "player_b": "Koolst3r",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Bestest Pals",
+    "player_b": "Inky",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Jorg",
+    "player_b": "Eastea",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Everest",
+    "player_b": "Koolst3r",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Inky",
+    "player_b": "Eastea",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "AFK797",
+    "player_b": "Bestest Pals",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Koolst3r",
+    "player_b": "Jorg",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "AFK797",
+    "player_b": "Inky",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Koolst3r",
+    "player_b": "Eastea",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Everest",
+    "player_b": "Bestest Pals",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Koolst3r",
+    "player_b": "Inky",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Everest",
+    "player_b": "AFK797",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Bestest Pals",
+    "player_b": "Jorg",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Everest",
+    "player_b": "Inky",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "AFK797",
+    "player_b": "Jorg",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool A2",
+    "player_a": "Bestest Pals",
+    "player_b": "Eastea",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "MindReader",
+    "player_b": "MasterBacon",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Dragg",
+    "player_b": "Broccoli",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "JERRA",
+    "player_b": "SJ Ryker",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "DARTMOUTH",
+    "player_b": "MasterBacon",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "MindReader",
+    "player_b": "JERRA",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Dragg",
+    "player_b": "SJ Ryker",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "DARTMOUTH",
+    "player_b": "Broccoli",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "JERRA",
+    "player_b": "MasterBacon",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "MindReader",
+    "player_b": "Dragg",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "DARTMOUTH",
+    "player_b": "JERRA",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Broccoli",
+    "player_b": "SJ Ryker",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Dragg",
+    "player_b": "MasterBacon",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "DARTMOUTH",
+    "player_b": "SJ Ryker",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "JERRA",
+    "player_b": "Dragg",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "MindReader",
+    "player_b": "Broccoli",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "DARTMOUTH",
+    "player_b": "Dragg",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "MindReader",
+    "player_b": "SJ Ryker",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Broccoli",
+    "player_b": "MasterBacon",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "DARTMOUTH",
+    "player_b": "MindReader",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "SJ Ryker",
+    "player_b": "MasterBacon",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "JERRA",
+    "player_b": "Broccoli",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "NSFrog",
+    "player_b": "Colbone",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "Devison",
+    "player_b": "poly",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "nunavut kaiju",
+    "player_b": "CHEX",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "Colin North",
+    "player_b": "Colbone",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "CHEX",
+    "player_b": "NSFrog",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "nunavut kaiju",
+    "player_b": "Devison",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "Colin North",
+    "player_b": "poly",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "CHEX",
+    "player_b": "Colbone",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "NSFrog",
+    "player_b": "Devison",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "Colin North",
+    "player_b": "CHEX",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "nunavut kaiju",
+    "player_b": "poly",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "Devison",
+    "player_b": "Colbone",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "Colin North",
+    "player_b": "nunavut kaiju",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "CHEX",
+    "player_b": "Devison",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "NSFrog",
+    "player_b": "poly",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "Colin North",
+    "player_b": "Devison",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "nunavut kaiju",
+    "player_b": "NSFrog",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "poly",
+    "player_b": "Colbone",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "NSFrog",
+    "player_b": "Colin North",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "nunavut kaiju",
+    "player_b": "Colbone",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "poly",
+    "player_b": "CHEX",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Fray",
+    "player_b": "AFK797",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "MindReader",
+    "player_b": "Colin North",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Everest",
+    "player_b": "mac jones",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "DARTMOUTH",
+    "player_b": "nunavut kaiju",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "Fray",
+    "player_b": "MindReader",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "DARTMOUTH",
+    "player_b": "Everest",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Final",
+    "player_a": "Fray",
+    "player_b": "DARTMOUTH",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Grand Final",
+    "player_a": "Fray",
+    "player_b": "DARTMOUTH",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Brandon",
+    "player_b": "Koolst3r",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "JERRA",
+    "player_b": "CHEX",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Jonny 'Gumball' Gamble",
+    "player_b": "Bestest Pals",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "NSFrog",
+    "player_b": "Dragg",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "nunavut kaiju",
+    "player_b": "Brandon",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "JERRA",
+    "player_b": "mac jones",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Colin North",
+    "player_b": "Jonny 'Gumball' Gamble",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "NSFrog",
+    "player_b": "AFK797",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Colin North",
+    "player_b": "NSFrog",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "JERRA",
+    "player_b": "nunavut kaiju",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "Everest",
+    "player_b": "Colin North",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "MindReader",
+    "player_b": "JERRA",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Semi-Final",
+    "player_a": "MindReader",
+    "player_b": "Everest",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Final",
+    "player_a": "DARTMOUTH",
+    "player_b": "MindReader",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  }
+]

@@ -13,14 +13,13 @@ Defaults (relative to script location):
 
 Outputs:
     computed/ratings.json             - Sequential Glicko-2 snapshots after each tournament
-    computed/ratings-retroactive.json - Retroactive snapshots (full-season context)
     computed/ratings-whole-history.json - Whole-History snapshots (joint graph solve, no placement seeding)
     computed/h2h.json                 - Head-to-head records between every player pair
     computed/stats.json               - Per-player career stats
 
 DQ sets are excluded from all rating calculations but are counted in stats.
 
-Rating approach (Sequential/Retroactive):
+Rating approach (Sequential):
   New players (no prior rating) are seeded from their final tournament
   placement before Glicko-2 runs. 1st place seeds at 1700, last place at
   1300, smooth curve in between scaled to field size. This gives the
@@ -80,7 +79,27 @@ ENTRANT_MAX_BONUS  = 0.25  # how far above 1.0 the single largest tournament in 
 
 LOSS_FLOOR = 0.1   # a loss counts as this instead of 0.0 in Glicko-2's outcome value — a small
                     # amount of "credit for competing" that softens how hard a loss pulls rating
-                    # down, without touching how much a win pulls it up (see set_outcome)
+                    # down, without touching how much a win pulls it up (see set_outcome).
+                    # Capped at the expected score inside glicko2_update, so a loss can never
+                    # RAISE a rating (vs a vastly stronger opponent the expected score can be
+                    # below 0.1, which would otherwise make the "loss" count as an overperformance).
+
+ELIGIBLE_POINTS    = 2      # qualifier points needed for an official rank (the official rankings'
+                            # rule: 2 qualifying events, with Supernova worth 2 — see _qualifier_value)
+PROVISIONAL_PRIOR_RD = 125.0  # provisional players' DISPLAYED rating is judged only by their results
+                              # against officially ranked players, starting from a firm average (1500
+                              # with this RD) so a few games only nudge it (see _anchored_rating).
+                              # Display-only — never inside the rating math, so beating a provisional
+                              # player is still worth exactly what they're really worth.
+
+SIGNATURE_WIN_WEIGHT = 0.8  # ranking bonus for "punch-up" wins: this fraction of the average amount by
+SIGNATURE_WIN_COUNT  = 3    # which a player's best N distinct wins' opponents out-rate them (0 if they
+                            # never beat anyone rated above them). Display/ranking only — like the
+                            # provisional adjustment it never feeds back into the rating math.
+                            # Rewards signature wins the way a rankings panel would (user's choice, 0.8).
+
+DQ_PENALTY_FRACTION = 0.5  # a DQ loss costs this fraction of what a real loss to the same opponent
+                           # would cost (see the dq_losses branch of run_tournament)
 
 
 def placement_seed(place, n):
@@ -185,11 +204,22 @@ def glicko2_update(mu, phi, sigma, results):
         phi_new = min(math.sqrt(phi**2 + sigma**2), PHI_0 / SCALE)
         return mu, phi_new, sigma
 
-    v_inv = sum(g(pj)**2 * E(mu, mj, pj) * (1 - E(mu, mj, pj))
-                for mj, pj, _ in results)
+    # A loss-type result (outcome below a draw) is capped at the expected
+    # score, so it can only ever pull the rating down or leave it unchanged —
+    # never up. Only matters for extreme mismatches (see LOSS_FLOOR).
+    #
+    # An optional 4th element per result is an evidence weight (default 1.0):
+    # a set from an event with "set_weight": 1.5 (Supernova) counts as 1.5
+    # sets' worth of evidence.
+    results = [(r[0], r[1], r[2], r[3] if len(r) > 3 else 1.0) for r in results]
+    results = [(mj, pj, min(s, E(mu, mj, pj)) if s < 0.5 else s, w)
+               for mj, pj, s, w in results]
+
+    v_inv = sum(w * g(pj)**2 * E(mu, mj, pj) * (1 - E(mu, mj, pj))
+                for mj, pj, _, w in results)
     v = 1.0 / v_inv
 
-    delta_sum = sum(g(pj) * (s - E(mu, mj, pj)) for mj, pj, s in results)
+    delta_sum = sum(w * g(pj) * (s - E(mu, mj, pj)) for mj, pj, s, w in results)
     delta = v * delta_sum
 
     a = math.log(sigma**2)
@@ -232,16 +262,20 @@ def glicko2_update(mu, phi, sigma, results):
 # Rating convergence
 # ---------------------------------------------------------------------------
 
-def run_tournament(playable, prior_states, dq_losses=None):
+def run_tournament(playable, prior_states, dq_losses=None, weights=None):
     """
     Compute converged ratings for one tournament period.
     prior_states already has placement seeds applied for new players.
+    weights (optional) gives each playable set an evidence weight — its
+    event's "set_weight" (default 1.0, Supernova 1.5).
 
     Pass 1: standard Glicko-2 (establishes RD/volatility).
     Passes 2+: freeze RD/volatility, iterate ratings until convergence.
     """
     period_players = set(t for ta, tb, _, __ in playable for t in (ta, tb))
     mu0, phi0 = to_g2(MU_0, PHI_0)
+    if weights is None:
+        weights = [1.0] * len(playable)
 
     def get_prior(tag):
         return prior_states.get(tag, [mu0, phi0, SIGMA_0])
@@ -251,9 +285,9 @@ def run_tournament(playable, prior_states, dq_losses=None):
     for tag in period_players:
         cur = get_prior(tag)
         results = [
-            (get_prior(tb)[0], get_prior(tb)[1], oa) if ta == tag
-            else (get_prior(ta)[0], get_prior(ta)[1], ob)
-            for ta, tb, oa, ob in playable if ta == tag or tb == tag
+            (get_prior(tb)[0], get_prior(tb)[1], oa, w) if ta == tag
+            else (get_prior(ta)[0], get_prior(ta)[1], ob, w)
+            for (ta, tb, oa, ob), w in zip(playable, weights) if ta == tag or tb == tag
         ]
         nm, np, ns = glicko2_update(cur[0], cur[1], cur[2], results)
         states[tag] = [nm, np, ns]
@@ -271,9 +305,9 @@ def run_tournament(playable, prior_states, dq_losses=None):
             phi, sigma = frozen_phi[tag], frozen_sigma[tag]
             prior_mu = get_prior(tag)[0]
             results = [
-                (states[tb][0], frozen_phi[tb], oa) if ta == tag
-                else (states[ta][0], frozen_phi[ta], ob)
-                for ta, tb, oa, ob in playable if ta == tag or tb == tag
+                (states[tb][0], frozen_phi[tb], oa, w) if ta == tag
+                else (states[ta][0], frozen_phi[ta], ob, w)
+                for (ta, tb, oa, ob), w in zip(playable, weights) if ta == tag or tb == tag
             ]
             nm, np, ns = glicko2_update(prior_mu, phi, sigma, results)
             new_states[tag] = [nm, frozen_phi[tag], frozen_sigma[tag]]
@@ -287,18 +321,22 @@ def run_tournament(playable, prior_states, dq_losses=None):
         if max_delta < CONVERGE_DELTA:
             break
 
-    # Apply DQ losses: each DQ'd player takes a half-penalty loss against
-    # their actual opponent's converged rating. A score of 0.45 (part way
-    # between 0=full loss and 0.5=draw) gives half the normal Glicko-2
-    # penalty applied ON TOP of the converged rating — not from the prior.
-    # Using the real opponent means losing to a strong player hurts less
-    # than losing to a weak one, as expected.
+    # Apply DQ losses: each DQ'd player takes DQ_PENALTY_FRACTION (half) of the
+    # penalty a real loss to that same opponent would have cost, applied ON TOP of the converged
+    # rating — not from the prior. Glicko-2 moves a rating by (outcome -
+    # expected score), so "half a loss" has to be measured against this
+    # opponent's expected score: the DQ outcome is the midpoint between the
+    # expected score and a real loss's outcome. (A fixed 0.45 only meant
+    # "half a loss" against an evenly matched opponent; against anyone more
+    # than ~35 points stronger it counted as an overperformance and RAISED
+    # the DQ'd player's rating.) Using the real opponent still means a DQ to
+    # a strong player costs less than a DQ to a weak one, as expected.
     if dq_losses:
         mu0_g2, phi0_g2 = to_g2(MU_0, PHI_0)
         for tag, opp_tag in dq_losses:
             cur = states.get(tag)
             if cur is None:
-                cur = [get_prior(tag)[0], phi0_g2, SIGMA_0]
+                cur = [get_prior(tag)[0], phi0_g2, get_prior(tag)[2]]
             # Use opponent's converged rating if available, else their prior
             if opp_tag in states:
                 opp_mu  = states[opp_tag][0]
@@ -307,13 +345,19 @@ def run_tournament(playable, prior_states, dq_losses=None):
                 opp_mu, opp_phi = get_prior(opp_tag)[:2]
             # Start from converged rating (cur[0]), not prior, so the penalty
             # applies on top of what they actually earned in real sets
+            expected = E(cur[0], opp_mu, opp_phi)
+            loss_out = min(LOSS_FLOOR, expected)       # what a real loss would score
+            dq_out   = expected + DQ_PENALTY_FRACTION * (loss_out - expected)   # that fraction of the loss's penalty
+            # Keep the player's own volatility (from this event's pass 1, or
+            # their prior) — a DQ shouldn't reset it to the default SIGMA_0.
+            sigma = frozen_sigma.get(tag, cur[2])
             nm, np, ns = glicko2_update(
                 cur[0],
                 frozen_phi.get(tag, cur[1]),
-                SIGMA_0,
-                [(opp_mu, opp_phi, 0.45)]  # half-penalty vs actual opponent
+                sigma,
+                [(opp_mu, opp_phi, dq_out)]
             )
-            states[tag] = [nm, frozen_phi.get(tag, cur[1]), SIGMA_0]
+            states[tag] = [nm, frozen_phi.get(tag, cur[1]), sigma]
 
     return states
 
@@ -356,8 +400,8 @@ def is_dq(s):
 def is_double_dq(s):
     """True if BOTH sides no-showed — neither player actually competed, so
     (unlike a normal single-sided DQ) this set should cost nobody anything:
-    both get a DQ loss recorded for bookkeeping, but no rating impact at all,
-    since there's no real opponent performance to calibrate a penalty against."""
+    no rating impact, and it isn't counted in either player's sets_lost /
+    sets_total either — a set that never happened isn't a loss for anyone."""
     sa, sb = s.get('score_a'), s.get('score_b')
     return (sa == 'DQ' and sb == 'DQ') or (sa == 0 and sb == 0)
 
@@ -380,23 +424,184 @@ def h2h_key(a, b):
 
 
 # ---------------------------------------------------------------------------
+# Official-ranking eligibility
+# ---------------------------------------------------------------------------
+
+def _withdrawal_forfeits(tournament, raw_sets, alt_index):
+    """
+    Forfeits for players who withdrew, as listed in the tournament's
+    "withdrawals" (recorded by hand after review — never guessed here).
+    Returns (withdrawn_tag, opponent_tag) pairs, applied exactly like DQ
+    losses (DQ_PENALTY_FRACTION of a real loss each) but rating-only: they
+    don't add to anyone's recorded set count, since the sets never happened.
+
+      {"tag": X, "pool": P}
+          X left pool P: each unreported 0-0 set X has in P, against an
+          opponent who played at least one real set in P, is forfeited.
+      {"tag": X, "replaced_by": Y, "phase": D}
+          X qualified for phase D (e.g. "Division 3") but never played it; Y
+          took the spot. X forfeits one set against each opponent Y actually
+          played in their pool of phase D.
+    """
+    out = []
+    real = lambda st: set_outcome(st) is not None
+    for w in tournament.get('withdrawals', []):
+        x = resolve(w['tag'], alt_index)
+        if 'pool' in w:
+            pool = [st for st in raw_sets if st['round'] == w['pool']]
+            active = {resolve(t, alt_index) for st in pool if real(st) for t in (st['player_a'], st['player_b'])}
+            for st in pool:
+                a, b = resolve(st['player_a'], alt_index), resolve(st['player_b'], alt_index)
+                if x in (a, b) and st.get('score_a') == 0 and st.get('score_b') == 0:
+                    opp = b if a == x else a
+                    if opp in active:
+                        out.append((x, opp))
+        else:
+            y = resolve(w['replaced_by'], alt_index)
+            rounds = {st['round'] for st in raw_sets
+                      if st['round'].startswith(w['phase'] + ' Pool')
+                      and y in (resolve(st['player_a'], alt_index), resolve(st['player_b'], alt_index))}
+            opps = {resolve(t, alt_index) for st in raw_sets if st['round'] in rounds and real(st)
+                    and y in (resolve(st['player_a'], alt_index), resolve(st['player_b'], alt_index))
+                    for t in (st['player_a'], st['player_b'])} - {y}
+            out += [(x, o) for o in sorted(opps)]
+    return out
+
+
+def _qualifier_value(tournament):
+    """How many qualifier points attending this event is worth: 0 if it isn't
+    rankings_eligible, else its `qualifier_value` (Supernova = 2), default 1."""
+    if not tournament.get('rankings_eligible', True):
+        return 0
+    return tournament.get('qualifier_value', 1)
+
+
+def _attendance(tournaments, sets_dir, alt_index):
+    """tid -> set of players who played at least one real (non-DQ) set there.
+    Same attendance rule as everywhere else: DQ'd out of every set = didn't
+    attend, so it earns no qualifier points either."""
+    out = {}
+    for t in tournaments:
+        path = os.path.join(sets_dir, f"{t['id']}.json")
+        played = set()
+        if os.path.exists(path):
+            for s in load_json(path):
+                if set_outcome(s) is not None:
+                    played.add(resolve(s['player_a'], alt_index))
+                    played.add(resolve(s['player_b'], alt_index))
+        out[t['id']] = played
+    return out
+
+
+def _real_sets_by_event(tournaments, sets_dir, alt_index):
+    """tid -> list of (tag_a, tag_b, outcome_a, outcome_b) for real (non-DQ) sets."""
+    out = {}
+    for t in tournaments:
+        path = os.path.join(sets_dir, f"{t['id']}.json")
+        rows = []
+        if os.path.exists(path):
+            for s in load_json(path):
+                o = set_outcome(s)
+                if o is not None:
+                    rows.append((resolve(s['player_a'], alt_index),
+                                 resolve(s['player_b'], alt_index), o[0], o[1]))
+        out[t['id']] = rows
+    return out
+
+
+def _anchored_rating(tag, history, by_tag):
+    """
+    A provisional player's rating judged ONLY by their real sets against
+    officially ranked (non-provisional) players, starting from a firm
+    average (MU_0 with PROVISIONAL_PRIOR_RD). Beating a strong ranked player
+    counts for a lot, beating a weak one for little, and with few such sets
+    the result stays near average — so a dominant record inside an isolated
+    local scene (whose overall level can't be measured) doesn't carry over.
+    """
+    results = []
+    for ta, tb, oa, ob in history:
+        if ta == tag and tb in by_tag and not by_tag[tb]['provisional']:
+            opp, sc = by_tag[tb], oa
+        elif tb == tag and ta in by_tag and not by_tag[ta]['provisional']:
+            opp, sc = by_tag[ta], ob
+        else:
+            continue
+        m, p = to_g2(opp['raw_rating'], opp['rd'])
+        results.append((m, p, sc))
+    mu, phi = to_g2(MU_0, PROVISIONAL_PRIOR_RD)
+    m, _, _ = glicko2_update(mu, phi, SIGMA_0, results)
+    return to_display(m, 0)[0]
+
+
+def _finalize_ranking(entries, points, history):
+    """
+    Apply the official-ranking rule to one snapshot's entries (each carrying
+    its raw display rating in 'rating'; `history` = all real sets up to this
+    snapshot). A player below ELIGIBLE_POINTS qualifier points is
+    provisional: no official rank (rank None), and their displayed 'rating'
+    is the LOWER of their real rating and their rating judged only against
+    officially ranked players (_anchored_rating). Every player then gets a
+    signature-wins bonus (see SIGNATURE_WIN_WEIGHT). 'raw_rating' keeps the
+    real value. Sorted by displayed rating; official ranks count eligible
+    players only.
+    """
+    for e in entries:
+        pts = points.get(e['tag'], 0)
+        e['raw_rating']       = e['rating']
+        e['qualifier_points'] = pts
+        e['provisional']      = pts < ELIGIBLE_POINTS
+    by_tag = {e['tag']: e for e in entries}
+    for e in entries:
+        if e['provisional']:
+            e['rating'] = round(min(e['raw_rating'],
+                                    _anchored_rating(e['tag'], history, by_tag)), 2)
+    # Signature-wins bonus, measured against each player's trustworthy rating
+    # (the value above: real rating for ranked players, the anchored value for
+    # provisional ones), counting wins over officially ranked opponents only.
+    base = {e['tag']: e['rating'] for e in entries}
+    beaten = defaultdict(set)
+    for ta, tb, oa, ob in history:
+        if oa > ob:
+            beaten[ta].add(tb)
+        elif ob > oa:
+            beaten[tb].add(ta)
+    for e in entries:
+        t = e['tag']
+        # Only wins over officially ranked opponents count: a win between two
+        # provisional players (e.g. inside one isolated local scene) says
+        # little, since their trustworthy ratings differ mainly by how
+        # connected each is, not by strength.
+        margins = sorted((max(0.0, base[o] - base[t]) for o in beaten[t]
+                          if o in base and not by_tag[o]['provisional']),
+                         reverse=True)[:SIGNATURE_WIN_COUNT]
+        bonus = SIGNATURE_WIN_WEIGHT * sum(margins) / SIGNATURE_WIN_COUNT
+        e['signature_bonus'] = round(bonus, 2)
+        e['rating'] = round(base[t] + bonus, 2)
+    entries.sort(key=lambda x: (-x['rating'], x['tag'].lower(), x['tag']))
+    rank = 0
+    for e in entries:
+        if e['provisional']:
+            e['rank'] = None
+        else:
+            rank += 1
+            e['rank'] = rank
+    return entries
+
+
+# ---------------------------------------------------------------------------
 # Pipeline
 # ---------------------------------------------------------------------------
 
-def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
-                  season_ratings=None, season_tournament_counts=None,
-                  n_entrants_max=0):
+def run_pipeline(tournaments, sets_dir, alt_index, n_entrants_max=0):
     """
-    Process all tournaments and return (snapshots, h2h, stats_acc).
+    Sequential pipeline: process all tournaments in date order, each using the
+    ratings from all prior tournaments as priors (standard Glicko-2), and
+    return (snapshots, h2h, stats_acc).
 
-    retroactive=False  — sequential: each tournament uses ratings from all
-                         prior tournaments as priors (standard Glicko-2).
-
-    retroactive=True   — retroactive: before processing tournament N, reset
-                         global ratings and reprocess tournaments 1..N-1 from
-                         scratch. This means every snapshot is computed with
-                         full-season context, so early wins against players who
-                         later prove strong are correctly valued.
+    (A former "Retroactive" mode was removed 2026-12-01: it turned out to be
+    exactly this same forward pass with end-of-season-informed seeding for
+    newcomers, not a true re-evaluation of past results. Whole-History is the
+    mode that uses full hindsight.)
     """
     mu0, phi0 = to_g2(MU_0, PHI_0)
 
@@ -408,19 +613,8 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
     })
     snapshots = []
 
-    def process_tournaments_up_to(idx, existing_h2h=None, existing_stats=None):
-        """Process tournaments[0..idx] and return global_ratings."""
-        gr = {}
-        for tournament in tournaments[:idx + 1]:
-            gr = process_one_tournament(tournament, gr, sets_dir, alt_index,
-                                        mu0, phi0, existing_h2h, existing_stats,
-                                        season_ratings, season_tournament_counts,
-                                        n_entrants_max)
-        return gr
-
     def process_one_tournament(tournament, global_ratings, sets_dir, alt_index,
                                 mu0, phi0, h2h_acc=None, stats_acc_=None,
-                                season_ratings=None, season_tournament_counts=None,
                                 n_entrants_max=0):
         tid        = tournament['id']
         n_entrants = tournament.get('entrant_count', 0)
@@ -444,16 +638,10 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
             if outcome is None:
                 dq_count += 1
                 if is_double_dq(s):
-                    # Neither player showed up — both get a DQ loss recorded
-                    # for bookkeeping, but neither enters dq_losses, so this
-                    # set has zero rating impact on either of them (no real
-                    # opponent performance exists to calibrate a penalty
-                    # against).
-                    if stats_acc_ is not None:
-                        stats_acc_[tag_a]['sets_lost']  += 1
-                        stats_acc_[tag_a]['sets_total'] += 1
-                        stats_acc_[tag_b]['sets_lost']  += 1
-                        stats_acc_[tag_b]['sets_total'] += 1
+                    # Neither player showed up — the set never happened, so
+                    # it's skipped entirely: no dq_losses entry (zero rating
+                    # impact) and no sets_lost/sets_total for either player.
+                    pass
                 elif is_dq(s):
                     if s.get('score_b') == 'DQ':
                         dq_losses.append((tag_b, tag_a))
@@ -469,6 +657,9 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
             playable.append((tag_a, tag_b, outcome[0], outcome[1]))
             players_with_real_sets.add(tag_a)
             players_with_real_sets.add(tag_b)
+
+        # Withdrawal forfeits (see _withdrawal_forfeits): rating-only DQ losses.
+        dq_losses.extend(_withdrawal_forfeits(tournament, raw_sets, alt_index))
 
         # Built only from playable sets. A player DQ'd out of every scheduled
         # match this tournament never lands here, so they never get a rating
@@ -546,19 +737,7 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
             if t in global_ratings and t in players_with_a_loss
         ]
 
-        if season_ratings is not None:
-            # Retroactive mode: same tested-anchor philosophy, but the anchor
-            # pool is field members with genuine multi-tournament season
-            # history (not just their own eventual rating from THIS event,
-            # which would be circular).
-            tested_field_season_ratings = [
-                season_ratings[t] for t in period_players
-                if t in season_ratings and t in players_with_a_loss
-                and season_tournament_counts.get(t, 0) > 1
-            ]
-            seed_top = _confidence_blend(tested_field_season_ratings, SEED_TOP)
-            has_established = True  # always seed from placement in retroactive mode
-        elif has_established:
+        if has_established:
             seed_top = _confidence_blend(tested_established_ratings, SEED_TOP)
         else:
             seed_top = SEED_TOP
@@ -583,7 +762,8 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
                 else:
                     prior[tag] = [mu0, phi0, SIGMA_0]
 
-        new_ratings = run_tournament(playable, prior, dq_losses)
+        new_ratings = run_tournament(playable, prior, dq_losses,
+                                     [tournament.get('set_weight', 1.0)] * len(playable))
 
         # RD decay for absent players
         for tag, st in global_ratings.items():
@@ -617,8 +797,12 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
         return global_ratings
 
     # ── Main loop ──
+    attendance = _attendance(tournaments, sets_dir, alt_index)
+    real_sets  = _real_sets_by_event(tournaments, sets_dir, alt_index)
+    points = defaultdict(int)   # qualifier points accumulated so far
+    history = []                # all real sets so far (for provisional players' displayed rating)
     global_ratings = {}
-    for i, tournament in enumerate(tournaments):
+    for tournament in tournaments:
         tid  = tournament['id']
         date = tournament['date']
         name = tournament['name']
@@ -628,30 +812,15 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
             print(f"  WARNING: no sets file for {tid}, skipping", file=sys.stderr)
             continue
 
-        if retroactive and i > 0:
-            # For the retroactive snapshot of tournament i, reprocess all
-            # prior tournaments from scratch using the same logic, but without
-            # accumulating h2h/stats (those come from the sequential pass).
-            # This gives us ratings for tournaments 0..i-1 that already reflect
-            # the full context of who those players turned out to be.
-            retroactive_ratings = {}
-            for j, prior_t in enumerate(tournaments[:i]):
-                prior_path = os.path.join(sets_dir, f"{prior_t['id']}.json")
-                if os.path.exists(prior_path):
-                    retroactive_ratings = process_one_tournament(
-                        prior_t, retroactive_ratings, sets_dir, alt_index,
-                        mu0, phi0, None, None, season_ratings, season_tournament_counts,
-                        n_entrants_max
-                    )
-            global_ratings = retroactive_ratings
-
         global_ratings = process_one_tournament(
             tournament, global_ratings, sets_dir, alt_index,
-            mu0, phi0, h2h, stats_acc, season_ratings, season_tournament_counts,
-            n_entrants_max
+            mu0, phi0, h2h, stats_acc, n_entrants_max
         )
 
-        ranked = sorted(
+        for p in attendance[tid]:
+            points[p] += _qualifier_value(tournament)
+        history.extend(real_sets[tid])
+        ranked = _finalize_ranking(
             [{"tag": tag, "rank": 0,
               "rating":      round(to_display(st[0], 0)[0], 2),
               "rd":          round(to_display(0, st[1])[1], 2),
@@ -659,10 +828,8 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
               "sets":        st[3],
               "tournaments": st[4]}
              for tag, st in global_ratings.items()],
-            key=lambda x: x['rating'], reverse=True
+            points, history
         )
-        for i_, p in enumerate(ranked):
-            p['rank'] = i_ + 1
 
         for entry in ranked:
             tag, rating = entry['tag'], entry['rating']
@@ -671,8 +838,7 @@ def run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
                 stats_acc[tag]['peak_rating_after'] = tid
 
         snapshots.append({"after": tid, "name": name, "date": date, "ratings": ranked})
-        mode = "retroactive" if retroactive else "sequential"
-        print(f"  [{mode}] {name} ({date}): {len(ranked)} players")
+        print(f"  [sequential] {name} ({date}): {len(ranked)} players")
 
     return snapshots, h2h, stats_acc
 
@@ -701,6 +867,7 @@ def run_whole_history_pipeline(tournaments, sets_dir, alt_index):
             continue
 
         all_playable   = []
+        all_weights    = []
         all_dq_losses  = []
         set_counts     = defaultdict(int)
         tournament_ids = defaultdict(set)
@@ -709,6 +876,7 @@ def run_whole_history_pipeline(tournaments, sets_dir, alt_index):
             sets_path = os.path.join(sets_dir, f"{prior_t['id']}.json")
             if not os.path.exists(sets_path):
                 continue
+            event_dq_losses = []
             for s in load_json(sets_path):
                 tag_a   = resolve(s['player_a'], alt_index)
                 tag_b   = resolve(s['player_b'], alt_index)
@@ -720,23 +888,35 @@ def run_whole_history_pipeline(tournaments, sets_dir, alt_index):
                     # either way, same as there.
                     if is_dq(s) and not is_double_dq(s):
                         if s.get('score_b') == 'DQ':
-                            all_dq_losses.append((tag_b, tag_a))
+                            event_dq_losses.append((tag_b, tag_a))
                         elif s.get('score_a') == 'DQ':
-                            all_dq_losses.append((tag_a, tag_b))
+                            event_dq_losses.append((tag_a, tag_b))
                     continue
                 all_playable.append((tag_a, tag_b, outcome[0], outcome[1]))
+                all_weights.append(prior_t.get('set_weight', 1.0))
                 set_counts[tag_a] += 1
                 set_counts[tag_b] += 1
                 tournament_ids[tag_a].add(prior_t['id'])
                 tournament_ids[tag_b].add(prior_t['id'])
+            event_dq_losses.extend(_withdrawal_forfeits(prior_t, load_json(sets_path), alt_index))
+            # Same per-event attendance rule as process_one_tournament: a DQ
+            # loss only counts against a player who played at least one real
+            # set at THAT event. A player DQ'd out of every set at an event
+            # didn't attend it, so it has no rating impact on them — even if
+            # they have real sets at other events in the accumulated graph.
+            all_dq_losses.extend((tag, opp) for tag, opp in event_dq_losses
+                                 if prior_t['id'] in tournament_ids[tag])
 
-        states = run_tournament(all_playable, {}, all_dq_losses)
+        states = run_tournament(all_playable, {}, all_dq_losses, all_weights)
 
         # Same rule as the other two modes: a player with zero real (non-DQ)
         # sets in their whole accumulated history didn't demonstrate
         # anything to rate, even though run_tournament()'s dq_losses branch
         # computes a rating for them internally.
-        ranked = sorted(
+        tmeta  = {t['id']: t for t in tournaments}
+        points = {tag: sum(_qualifier_value(tmeta[tid]) for tid in ids)
+                  for tag, ids in tournament_ids.items()}
+        ranked = _finalize_ranking(
             [{"tag": tag, "rank": 0,
               "rating":      round(to_display(st[0], 0)[0], 2),
               "rd":          round(to_display(0, st[1])[1], 2),
@@ -744,10 +924,8 @@ def run_whole_history_pipeline(tournaments, sets_dir, alt_index):
               "sets":        set_counts[tag],
               "tournaments": len(tournament_ids[tag])}
              for tag, st in states.items() if tag in set_counts],
-            key=lambda x: x['rating'], reverse=True
+            points, all_playable
         )
-        for i_, p in enumerate(ranked):
-            p['rank'] = i_ + 1
 
         snapshots.append({"after": tournament['id'], "name": tournament['name'],
                            "date": tournament['date'], "ratings": ranked})
@@ -784,29 +962,10 @@ def main():
 
     os.makedirs(output_dir, exist_ok=True)
 
-    # ── Run all three pipelines ──
+    # ── Run both pipelines ──
     print("Running sequential pipeline...")
-    seq_snaps, seq_h2h, seq_stats = run_pipeline(tournaments, sets_dir, alt_index, retroactive=False,
+    seq_snaps, seq_h2h, seq_stats = run_pipeline(tournaments, sets_dir, alt_index,
                                                   n_entrants_max=n_entrants_max)
-
-    # Build season_ratings: each player's rating after their last attended tournament.
-    # Used by the retroactive pass to set informed seed ceilings even for tournament 1.
-    # season_tournament_counts (their final season-long tournament count) gates
-    # which of those season ratings count as real external signal vs a
-    # debutant's own seed-derived number circularly validating itself.
-    season_ratings = {}
-    season_tournament_counts = {}
-    for snap in seq_snaps:
-        for p in snap['ratings']:
-            # Overwrite each time — last snapshot where player appears wins
-            season_ratings[p['tag']] = p['rating']
-            season_tournament_counts[p['tag']] = p['tournaments']
-
-    print("Running retroactive pipeline...")
-    ret_snaps, _, _ = run_pipeline(tournaments, sets_dir, alt_index,
-                                    retroactive=True, season_ratings=season_ratings,
-                                    season_tournament_counts=season_tournament_counts,
-                                    n_entrants_max=n_entrants_max)
 
     print("Running whole-history pipeline...")
     wh_snaps = run_whole_history_pipeline(tournaments, sets_dir, alt_index)
@@ -817,17 +976,12 @@ def main():
         json.dump({"snapshots": seq_snaps}, f, indent=2, ensure_ascii=False)
     print(f"\nWrote {seq_path}")
 
-    ret_path = os.path.join(output_dir, 'ratings-retroactive.json')
-    with open(ret_path, 'w', encoding='utf-8') as f:
-        json.dump({"snapshots": ret_snaps}, f, indent=2, ensure_ascii=False)
-    print(f"Wrote {ret_path}")
-
     wh_path = os.path.join(output_dir, 'ratings-whole-history.json')
     with open(wh_path, 'w', encoding='utf-8') as f:
         json.dump({"snapshots": wh_snaps}, f, indent=2, ensure_ascii=False)
     print(f"Wrote {wh_path}")
 
-    # ── H2H (same for all three — based on actual results, not ratings) ──
+    # ── H2H (same for both — based on actual results, not ratings) ──
     h2h_out = [{"players": list(k), "wins": v['wins'], "sets": v['sets'],
                  "by_tournament": {t: {"wins": b['wins'], "sets": b['sets']}
                                    for t, b in v['by_tournament'].items()}}

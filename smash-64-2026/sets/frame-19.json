@@ -1,0 +1,962 @@
+[
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "Salad",
+    "player_b": "PEACEPRIZE",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "X0v3r",
+    "player_b": "Squeegee",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "Robert",
+    "player_b": "PEACEPRIZE",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "X0v3r",
+    "player_b": "Salad",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "Robert",
+    "player_b": "Squeegee",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "X0v3r",
+    "player_b": "PEACEPRIZE",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "Robert",
+    "player_b": "X0v3r",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "Salad",
+    "player_b": "Squeegee",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "Robert",
+    "player_b": "Salad",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 1",
+    "player_a": "PEACEPRIZE",
+    "player_b": "Squeegee",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Schickler",
+    "player_b": "MOOSE",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Darneld Leviticus Sackington",
+    "player_b": "Jboss",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Bobakanoosh",
+    "player_b": "MOOSE",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Darneld Leviticus Sackington",
+    "player_b": "Schickler",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Bobakanoosh",
+    "player_b": "Jboss",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Darneld Leviticus Sackington",
+    "player_b": "MOOSE",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Bobakanoosh",
+    "player_b": "Darneld Leviticus Sackington",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Schickler",
+    "player_b": "Jboss",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "Bobakanoosh",
+    "player_b": "Schickler",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 2",
+    "player_a": "MOOSE",
+    "player_b": "Jboss",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "DK Jugador",
+    "player_b": "freakbob58",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "Halofactory",
+    "player_b": "Blooky",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "toby",
+    "player_b": "freakbob58",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "DK Jugador",
+    "player_b": "Halofactory",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "toby",
+    "player_b": "Blooky",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "freakbob58",
+    "player_b": "Halofactory",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "toby",
+    "player_b": "Halofactory",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "DK Jugador",
+    "player_b": "Blooky",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "toby",
+    "player_b": "DK Jugador",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 3",
+    "player_a": "freakbob58",
+    "player_b": "Blooky",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "Maniac379",
+    "player_b": "LeChrom Jairs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "JacTotum",
+    "player_b": "Chair",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "Luigikid64",
+    "player_b": "LeChrom Jairs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "Maniac379",
+    "player_b": "JacTotum",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "Luigikid64",
+    "player_b": "Chair",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "JacTotum",
+    "player_b": "LeChrom Jairs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "Luigikid64",
+    "player_b": "JacTotum",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "Maniac379",
+    "player_b": "Chair",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "Luigikid64",
+    "player_b": "Maniac379",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 1 Pool 4",
+    "player_a": "LeChrom Jairs",
+    "player_b": "Chair",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Ashes",
+    "player_b": "Avasion",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Squeegee",
+    "player_b": "slender",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Halofactory",
+    "player_b": "Avasion",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Squeegee",
+    "player_b": "Ashes",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Halofactory",
+    "player_b": "slender",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Squeegee",
+    "player_b": "Avasion",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Halofactory",
+    "player_b": "Squeegee",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Ashes",
+    "player_b": "slender",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "Halofactory",
+    "player_b": "Ashes",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 1",
+    "player_a": "slender",
+    "player_b": "Avasion",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "LeChrom Jairs",
+    "player_b": "PRIONBOIL",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "The Crow",
+    "player_b": "Vaughn",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "Jboss",
+    "player_b": "PRIONBOIL",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "LeChrom Jairs",
+    "player_b": "The Crow",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "Jboss",
+    "player_b": "Vaughn",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "The Crow",
+    "player_b": "PRIONBOIL",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "Jboss",
+    "player_b": "The Crow",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "LeChrom Jairs",
+    "player_b": "Vaughn",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "Jboss",
+    "player_b": "LeChrom Jairs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 2",
+    "player_a": "PRIONBOIL",
+    "player_b": "Vaughn",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "PEACEPRIZE",
+    "player_b": "Puigi",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "Haggles",
+    "player_b": "Toxzis",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "Blooky",
+    "player_b": "Puigi",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "PEACEPRIZE",
+    "player_b": "Toxzis",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "Blooky",
+    "player_b": "Haggles",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "Toxzis",
+    "player_b": "Puigi",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "Blooky",
+    "player_b": "Toxzis",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "PEACEPRIZE",
+    "player_b": "Haggles",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "Blooky",
+    "player_b": "PEACEPRIZE",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 3",
+    "player_a": "Haggles",
+    "player_b": "Puigi",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "JacTotum",
+    "player_b": "Kellex",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "VOx",
+    "player_b": "Clibs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "freakbob58",
+    "player_b": "Kellex",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "JacTotum",
+    "player_b": "VOx",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "freakbob58",
+    "player_b": "Clibs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "VOx",
+    "player_b": "Kellex",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "freakbob58",
+    "player_b": "VOx",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "JacTotum",
+    "player_b": "Clibs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "JacTotum",
+    "player_b": "freakbob58",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 4",
+    "player_a": "Clibs",
+    "player_b": "Kellex",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "J64",
+    "player_b": "Harlem",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "Chair",
+    "player_b": "InsertURL",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "MOOSE",
+    "player_b": "Harlem",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "Chair",
+    "player_b": "J64",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "MOOSE",
+    "player_b": "InsertURL",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "Chair",
+    "player_b": "Harlem",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "Chair",
+    "player_b": "MOOSE",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "J64",
+    "player_b": "InsertURL",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "MOOSE",
+    "player_b": "J64",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Division 2 Pool 5",
+    "player_a": "Harlem",
+    "player_b": "InsertURL",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Robert",
+    "player_b": "LeChrom Jairs",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Schickler",
+    "player_b": "DK Jugador",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Darneld Leviticus Sackington",
+    "player_b": "freakbob58",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Luigikid64",
+    "player_b": "PEACEPRIZE",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Bobakanoosh",
+    "player_b": "Halofactory",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Maniac379",
+    "player_b": "Salad",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "X0v3r",
+    "player_b": "JacTotum",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "toby",
+    "player_b": "MOOSE",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Robert",
+    "player_b": "Schickler",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Luigikid64",
+    "player_b": "Darneld Leviticus Sackington",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Bobakanoosh",
+    "player_b": "Maniac379",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "toby",
+    "player_b": "X0v3r",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "Robert",
+    "player_b": "Luigikid64",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "Bobakanoosh",
+    "player_b": "toby",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Final",
+    "player_a": "Robert",
+    "player_b": "Bobakanoosh",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Grand Final",
+    "player_a": "Robert",
+    "player_b": "Bobakanoosh",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "DK Jugador",
+    "player_b": "LeChrom Jairs",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "PEACEPRIZE",
+    "player_b": "freakbob58",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Salad",
+    "player_b": "Halofactory",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "MOOSE",
+    "player_b": "JacTotum",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "X0v3r",
+    "player_b": "DK Jugador",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Maniac379",
+    "player_b": "PEACEPRIZE",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Salad",
+    "player_b": "Darneld Leviticus Sackington",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Schickler",
+    "player_b": "MOOSE",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Salad",
+    "player_b": "Schickler",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "X0v3r",
+    "player_b": "Maniac379",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "Luigikid64",
+    "player_b": "X0v3r",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "toby",
+    "player_b": "Salad",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Semi-Final",
+    "player_a": "toby",
+    "player_b": "Luigikid64",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Final",
+    "player_a": "Bobakanoosh",
+    "player_b": "toby",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  }
+]

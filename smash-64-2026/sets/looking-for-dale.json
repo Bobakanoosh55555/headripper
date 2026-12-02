@@ -1,0 +1,538 @@
+[
+  {
+    "round": "Pool B1",
+    "player_a": "irrelevant",
+    "player_b": "WolfBiteZed",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "nihil",
+    "player_b": "Araknowsall",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Pokehero",
+    "player_b": "WolfBiteZed",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "irrelevant",
+    "player_b": "Araknowsall",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Pokehero",
+    "player_b": "nihil",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "WolfBiteZed",
+    "player_b": "Araknowsall",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Pokehero",
+    "player_b": "Araknowsall",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "irrelevant",
+    "player_b": "nihil",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "Pokehero",
+    "player_b": "irrelevant",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B1",
+    "player_a": "WolfBiteZed",
+    "player_b": "nihil",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "Ryan",
+    "player_b": "Bimbo",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "blockie",
+    "player_b": "G-Rabbit",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "FASTLIKERAT",
+    "player_b": "Ryan",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "blockie",
+    "player_b": "Bimbo",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "FASTLIKERAT",
+    "player_b": "G-Rabbit",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "blockie",
+    "player_b": "Ryan",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "FASTLIKERAT",
+    "player_b": "blockie",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "G-Rabbit",
+    "player_b": "Bimbo",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "FASTLIKERAT",
+    "player_b": "Bimbo",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Pool B2",
+    "player_a": "G-Rabbit",
+    "player_b": "Ryan",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "MUGEN 無限",
+    "player_b": "Hypnotic",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "Estrogwen",
+    "player_b": "cameron",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "AlanDeez",
+    "player_b": "Hypnotic",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "MUGEN 無限",
+    "player_b": "Estrogwen",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "AlanDeez",
+    "player_b": "cameron",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "Estrogwen",
+    "player_b": "Hypnotic",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "AlanDeez",
+    "player_b": "Estrogwen",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "MUGEN 無限",
+    "player_b": "cameron",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "MUGEN 無限",
+    "player_b": "AlanDeez",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B3",
+    "player_a": "Hypnotic",
+    "player_b": "cameron",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "deathline",
+    "player_b": "Oasis",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "TimberRoodles",
+    "player_b": "A-G",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "D3mon_Meli",
+    "player_b": "DarkNess",
+    "score_a": "W",
+    "score_b": "L",
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "deathline",
+    "player_b": "A-G",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "D3mon_Meli",
+    "player_b": "Oasis",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "TimberRoodles",
+    "player_b": "DarkNess",
+    "score_a": "W",
+    "score_b": "L",
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "deathline",
+    "player_b": "D3mon_Meli",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "A-G",
+    "player_b": "DarkNess",
+    "score_a": "W",
+    "score_b": "L",
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "TimberRoodles",
+    "player_b": "Oasis",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "deathline",
+    "player_b": "DarkNess",
+    "score_a": "W",
+    "score_b": "L",
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "D3mon_Meli",
+    "player_b": "TimberRoodles",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "Oasis",
+    "player_b": "A-G",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "deathline",
+    "player_b": "TimberRoodles",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "Oasis",
+    "player_b": "DarkNess",
+    "score_a": "W",
+    "score_b": "L",
+    "vod": ""
+  },
+  {
+    "round": "Pool B4",
+    "player_a": "D3mon_Meli",
+    "player_b": "A-G",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "deathline",
+    "player_b": "AlanDeez",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Pokehero",
+    "player_b": "blockie",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "D3mon_Meli",
+    "player_b": "MUGEN 無限",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "FASTLIKERAT",
+    "player_b": "irrelevant",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "Pokehero",
+    "player_b": "deathline",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "FASTLIKERAT",
+    "player_b": "D3mon_Meli",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Final",
+    "player_a": "Pokehero",
+    "player_b": "FASTLIKERAT",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Grand Final",
+    "player_a": "Pokehero",
+    "player_b": "FASTLIKERAT",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Hypnotic",
+    "player_b": "TimberRoodles",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Ryan",
+    "player_b": "WolfBiteZed",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Estrogwen",
+    "player_b": "Oasis",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "G-Rabbit",
+    "player_b": "nihil",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "irrelevant",
+    "player_b": "Hypnotic",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "MUGEN 無限",
+    "player_b": "Ryan",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Estrogwen",
+    "player_b": "blockie",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "AlanDeez",
+    "player_b": "G-Rabbit",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "MUGEN 無限",
+    "player_b": "irrelevant",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Estrogwen",
+    "player_b": "AlanDeez",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "MUGEN 無限",
+    "player_b": "deathline",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "D3mon_Meli",
+    "player_b": "Estrogwen",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Semi-Final",
+    "player_a": "MUGEN 無限",
+    "player_b": "D3mon_Meli",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Final",
+    "player_a": "FASTLIKERAT",
+    "player_b": "MUGEN 無限",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  }
+]

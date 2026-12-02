@@ -1,0 +1,242 @@
+[
+  {
+    "round": "Winners Round 1",
+    "player_a": "SuPeRbOoMfAn",
+    "player_b": "PigeonBorb",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Eltrion",
+    "player_b": "=Vivid=",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "SilverRush",
+    "player_b": "Mr. Groovy",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Anorak",
+    "player_b": "Kia",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "epad10",
+    "player_b": "Corshmell",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Murfur",
+    "player_b": "Jam",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Havri Horse",
+    "player_b": "Isildur",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Christo",
+    "player_b": "scooterdoops",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "SuPeRbOoMfAn",
+    "player_b": "Eltrion",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Anorak",
+    "player_b": "SilverRush",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "epad10",
+    "player_b": "Murfur",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Christo",
+    "player_b": "Havri Horse",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "SuPeRbOoMfAn",
+    "player_b": "Anorak",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "epad10",
+    "player_b": "Christo",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Final",
+    "player_a": "SuPeRbOoMfAn",
+    "player_b": "epad10",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Grand Final",
+    "player_a": "SuPeRbOoMfAn",
+    "player_b": "epad10",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "=Vivid=",
+    "player_b": "PigeonBorb",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Kia",
+    "player_b": "Mr. Groovy",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Corshmell",
+    "player_b": "Jam",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "scooterdoops",
+    "player_b": "Isildur",
+    "score_a": "W",
+    "score_b": "DQ",
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "=Vivid=",
+    "player_b": "Havri Horse",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Murfur",
+    "player_b": "Kia",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Corshmell",
+    "player_b": "SilverRush",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Eltrion",
+    "player_b": "scooterdoops",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Eltrion",
+    "player_b": "Corshmell",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "=Vivid=",
+    "player_b": "Murfur",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "Christo",
+    "player_b": "Eltrion",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "Anorak",
+    "player_b": "=Vivid=",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Semi-Final",
+    "player_a": "Christo",
+    "player_b": "Anorak",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Final",
+    "player_a": "epad10",
+    "player_b": "Christo",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  }
+]

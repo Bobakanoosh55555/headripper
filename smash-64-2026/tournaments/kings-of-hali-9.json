@@ -1,0 +1,42 @@
+{
+  "name": "Kings of Hali 9",
+  "id": "kings-of-hali-9",
+  "date": "2026-09-04",
+  "location": "Halifax, Canada",
+  "entrant_count": 28,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/kings-of-hali-9/event/64-singles",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "Fray", "place": 1 },
+    { "tag": "DARTMOUTH", "place": 2 },
+    { "tag": "MindReader", "place": 3 },
+    { "tag": "Everest", "place": 4 },
+    { "tag": "JERRA", "place": 5 },
+    { "tag": "Colin North", "place": 5 },
+    { "tag": "NSFrog", "place": 7 },
+    { "tag": "nunavut kaiju", "place": 7 },
+    { "tag": "mac jones", "place": 9 },
+    { "tag": "Jonny 'Gumball' Gamble", "place": 9 },
+    { "tag": "Brandon", "place": 9 },
+    { "tag": "AFK797", "place": 9 },
+    { "tag": "Koolst3r", "place": 13 },
+    { "tag": "Bestest Pals", "place": 13 },
+    { "tag": "Dragg", "place": 13 },
+    { "tag": "CHEX", "place": 13 },
+    { "tag": "Chaos", "place": 17 },
+    { "tag": "Jorg", "place": 17 },
+    { "tag": "Broccoli", "place": 17 },
+    { "tag": "Devison", "place": 17 },
+    { "tag": "JRoy", "place": 21 },
+    { "tag": "Inky", "place": 21 },
+    { "tag": "SJ Ryker", "place": 21 },
+    { "tag": "poly", "place": 21 },
+    { "tag": "Donell", "place": 25 },
+    { "tag": "Eastea", "place": 25 },
+    { "tag": "MasterBacon", "place": 25 },
+    { "tag": "Colbone", "place": 25 }
+  ]
+}

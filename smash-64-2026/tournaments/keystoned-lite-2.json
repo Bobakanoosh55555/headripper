@@ -1,0 +1,34 @@
+{
+  "name": "Keystoned Lite 2",
+  "id": "keystoned-lite-2",
+  "date": "2026-11-14",
+  "location": "Ivyland, PA",
+  "entrant_count": 20,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/keystoned-lite-2/event/ssb64-1v1",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "JPX", "place": 1 },
+    { "tag": "KD3", "place": 2 },
+    { "tag": "Finio", "place": 3 },
+    { "tag": "Lowww", "place": 4 },
+    { "tag": "Waxy:Joe", "place": 5 },
+    { "tag": "Fireblaster", "place": 5 },
+    { "tag": "The Yid", "place": 7 },
+    { "tag": "Miniohh!", "place": 7 },
+    { "tag": "dmolz", "place": 9 },
+    { "tag": "MasterHandJob", "place": 9 },
+    { "tag": "Razz", "place": 9 },
+    { "tag": "Couchsachraga", "place": 9 },
+    { "tag": "Wiseacre", "place": 13 },
+    { "tag": "Moosh_Da_Moosh", "place": 13 },
+    { "tag": "Stee", "place": 13 },
+    { "tag": "Rusty", "place": 13 },
+    { "tag": "Kristoff", "place": 17 },
+    { "tag": "Apparition", "place": 17 },
+    { "tag": "Heather", "place": 19 },
+    { "tag": "JEJ", "place": 19 }
+  ]
+}

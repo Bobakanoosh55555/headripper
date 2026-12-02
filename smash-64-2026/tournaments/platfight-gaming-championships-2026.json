@@ -1,0 +1,30 @@
+{
+  "name": "Platfight Gaming Championships 2026",
+  "id": "platfight-gaming-championships-2026",
+  "date": "2026-10-16",
+  "location": "Calgary, Canada",
+  "entrant_count": 16,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/platfight-gaming-championships-2026/event/smash-64-singles",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "SuPeRbOoMfAn", "place": 1 },
+    { "tag": "epad10", "place": 2 },
+    { "tag": "Christo", "place": 3 },
+    { "tag": "Anorak", "place": 4 },
+    { "tag": "Eltrion", "place": 5 },
+    { "tag": "=Vivid=", "place": 5 },
+    { "tag": "Corshmell", "place": 7 },
+    { "tag": "Murfur", "place": 7 },
+    { "tag": "Havri Horse", "place": 9 },
+    { "tag": "SilverRush", "place": 9 },
+    { "tag": "Kia", "place": 9 },
+    { "tag": "scooterdoops", "place": 9 },
+    { "tag": "PigeonBorb", "place": 13 },
+    { "tag": "Mr. Groovy", "place": 13 },
+    { "tag": "Jam", "place": 13 },
+    { "tag": "Isildur", "place": 13 }
+  ]
+}

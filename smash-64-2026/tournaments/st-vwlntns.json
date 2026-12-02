@@ -1,0 +1,33 @@
+{
+  "name": "St. Vwlntns",
+  "id": "st-vwlntns",
+  "date": "2026-02-28",
+  "location": "Ottawa, Canada",
+  "entrant_count": 19,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/st-vwlntns/event/64-vanilla-singles",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "Janco", "place": 1 },
+    { "tag": "rvn", "place": 2 },
+    { "tag": "grain", "place": 3 },
+    { "tag": "Shears", "place": 4 },
+    { "tag": "Bobakanoosh", "place": 5 },
+    { "tag": "Cptn Fbls", "place": 5 },
+    { "tag": "h2o", "place": 5 },
+    { "tag": "Nuggies", "place": 5 },
+    { "tag": "Tangerine", "place": 9 },
+    { "tag": "White", "place": 9 },
+    { "tag": "James Bong", "place": 11 },
+    { "tag": "Hotspank", "place": 11 },
+    { "tag": "wincancel", "place": 13 },
+    { "tag": "ZigzagZ", "place": 13 },
+    { "tag": "Squat Rob", "place": 15 },
+    { "tag": "sextc", "place": 15 },
+    { "tag": "Nikodemus", "place": 17 },
+    { "tag": "Dr. Unk", "place": 17 },
+    { "tag": "Broly", "place": 19 }
+  ]
+}

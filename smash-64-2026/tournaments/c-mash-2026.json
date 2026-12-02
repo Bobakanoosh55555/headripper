@@ -1,0 +1,30 @@
+{
+  "name": "C-Mash 2026",
+  "id": "c-mash-2026",
+  "date": "2026-02-06",
+  "location": "Berlin, Germany",
+  "entrant_count": 16,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/c-mash-2026/event/smash-singles",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "Kimimaru", "place": 1 },
+    { "tag": "PugMug", "place": 2 },
+    { "tag": "Wolvechen", "place": 3 },
+    { "tag": "Hartinator", "place": 4 },
+    { "tag": "Wookiee", "place": 5 },
+    { "tag": "Dr. Fent0nyl", "place": 5 },
+    { "tag": "Olikus", "place": 7 },
+    { "tag": "Bert", "place": 7 },
+    { "tag": "Prog", "place": 9 },
+    { "tag": "Wesker", "place": 9 },
+    { "tag": "DareDemon", "place": 9 },
+    { "tag": "SAIKO", "place": 9 },
+    { "tag": "$tay in $chool", "place": 13 },
+    { "tag": "wanagnos", "place": 13 },
+    { "tag": "lassulus", "place": 13 },
+    { "tag": "Kamatana", "place": 13 }
+  ]
+}

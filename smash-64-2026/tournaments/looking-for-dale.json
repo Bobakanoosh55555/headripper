@@ -1,0 +1,35 @@
+{
+  "name": "Looking for Dale",
+  "id": "looking-for-dale",
+  "date": "2026-09-12",
+  "location": "San Antonio, TX",
+  "entrant_count": 21,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/looking-for-dale/event/vanilla-singles",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "Pokehero", "place": 1 },
+    { "tag": "FASTLIKERAT", "place": 2 },
+    { "tag": "MUGEN 無限", "place": 3 },
+    { "tag": "D3mon_Meli", "place": 4 },
+    { "tag": "Estrogwen", "place": 5 },
+    { "tag": "deathline", "place": 5 },
+    { "tag": "irrelevant", "place": 7 },
+    { "tag": "AlanDeez", "place": 7 },
+    { "tag": "blockie", "place": 9 },
+    { "tag": "G-Rabbit", "place": 9 },
+    { "tag": "Ryan", "place": 9 },
+    { "tag": "Hypnotic", "place": 9 },
+    { "tag": "nihil", "place": 13 },
+    { "tag": "WolfBiteZed", "place": 13 },
+    { "tag": "TimberRoodles", "place": 13 },
+    { "tag": "Oasis", "place": 13 },
+    { "tag": "Araknowsall", "place": 17 },
+    { "tag": "Bimbo", "place": 17 },
+    { "tag": "cameron", "place": 17 },
+    { "tag": "A-G", "place": 17 },
+    { "tag": "DarkNess", "place": 21 }
+  ]
+}

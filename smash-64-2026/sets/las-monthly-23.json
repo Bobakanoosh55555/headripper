@@ -1,0 +1,690 @@
+[
+  {
+    "round": "Pool 1",
+    "player_a": "Hero Pie",
+    "player_b": "Quhzk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "derstuk",
+    "player_b": "BARD",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "MARV.v",
+    "player_b": "eddyspageddy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "SOTO",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "Hero Pie",
+    "player_b": "BARD",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "eddyspageddy",
+    "player_b": "Quhzk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "derstuk",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "MARV.v",
+    "player_b": "SOTO",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "Hero Pie",
+    "player_b": "eddyspageddy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "BARD",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "SOTO",
+    "player_b": "Quhzk",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "derstuk",
+    "player_b": "MARV.v",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "Hero Pie",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "eddyspageddy",
+    "player_b": "SOTO",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "MARV.v",
+    "player_b": "BARD",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "derstuk",
+    "player_b": "Quhzk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "Hero Pie",
+    "player_b": "SOTO",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "MARV.v",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "derstuk",
+    "player_b": "eddyspageddy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "BARD",
+    "player_b": "Quhzk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "Hero Pie",
+    "player_b": "MARV.v",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "SOTO",
+    "player_b": "derstuk",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "Quhzk",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "BARD",
+    "player_b": "eddyspageddy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "SOTO",
+    "player_b": "BARD",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "eddyspageddy",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "Hero Pie",
+    "player_b": "derstuk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 1",
+    "player_a": "MARV.v",
+    "player_b": "Quhzk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "blondie",
+    "player_b": "Broonz",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Lalo",
+    "player_b": "Aut0pilot",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Schmerka Berl",
+    "player_b": "duncs",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Sicc1",
+    "player_b": "D35",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "blondie",
+    "player_b": "Aut0pilot",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "duncs",
+    "player_b": "Broonz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Lalo",
+    "player_b": "D35",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Schmerka Berl",
+    "player_b": "Sicc1",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "blondie",
+    "player_b": "duncs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "D35",
+    "player_b": "Aut0pilot",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Sicc1",
+    "player_b": "Broonz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Schmerka Berl",
+    "player_b": "Lalo",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "blondie",
+    "player_b": "D35",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Sicc1",
+    "player_b": "duncs",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Aut0pilot",
+    "player_b": "Schmerka Berl",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Lalo",
+    "player_b": "Broonz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Sicc1",
+    "player_b": "blondie",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Schmerka Berl",
+    "player_b": "D35",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "duncs",
+    "player_b": "Lalo",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Broonz",
+    "player_b": "Aut0pilot",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "blondie",
+    "player_b": "Schmerka Berl",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Lalo",
+    "player_b": "Sicc1",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "D35",
+    "player_b": "Broonz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "duncs",
+    "player_b": "Aut0pilot",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Aut0pilot",
+    "player_b": "Sicc1",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "duncs",
+    "player_b": "D35",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "blondie",
+    "player_b": "Lalo",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Pool 2",
+    "player_a": "Schmerka Berl",
+    "player_b": "Broonz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Hero Pie",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "SOTO",
+    "player_b": "BARD",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "derstuk",
+    "player_b": "Quhzk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "MARV.v",
+    "player_b": "eddyspageddy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "blondie",
+    "player_b": "Broonz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "duncs",
+    "player_b": "Lalo",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Schmerka Berl",
+    "player_b": "Aut0pilot",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Sicc1",
+    "player_b": "D35",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Hero Pie",
+    "player_b": "SOTO",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "derstuk",
+    "player_b": "MARV.v",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "blondie",
+    "player_b": "duncs",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Schmerka Berl",
+    "player_b": "Sicc1",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "Hero Pie",
+    "player_b": "derstuk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "blondie",
+    "player_b": "Schmerka Berl",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Final",
+    "player_a": "Hero Pie",
+    "player_b": "blondie",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Grand Final",
+    "player_a": "Hero Pie",
+    "player_b": "blondie",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Traydozer",
+    "player_b": "BARD",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Quhzk",
+    "player_b": "eddyspageddy",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Lalo",
+    "player_b": "Broonz",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "D35",
+    "player_b": "Aut0pilot",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Sicc1",
+    "player_b": "Traydozer",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "duncs",
+    "player_b": "Quhzk",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "MARV.v",
+    "player_b": "Lalo",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "D35",
+    "player_b": "SOTO",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "MARV.v",
+    "player_b": "D35",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Sicc1",
+    "player_b": "duncs",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "derstuk",
+    "player_b": "Sicc1",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "Schmerka Berl",
+    "player_b": "MARV.v",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Semi-Final",
+    "player_a": "derstuk",
+    "player_b": "Schmerka Berl",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Final",
+    "player_a": "blondie",
+    "player_b": "derstuk",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  }
+]

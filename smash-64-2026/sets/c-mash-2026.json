@@ -1,0 +1,698 @@
+[
+  {
+    "round": "Swiss Round 1",
+    "player_a": "PugMug",
+    "player_b": "Bert",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 1",
+    "player_a": "Hartinator",
+    "player_b": "Wesker",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 1",
+    "player_a": "Wookiee",
+    "player_b": "DareDemon",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 1",
+    "player_a": "Kimimaru",
+    "player_b": "SAIKO",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 1",
+    "player_a": "Wolvechen",
+    "player_b": "$tay in $chool",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 1",
+    "player_a": "Olikus",
+    "player_b": "wanagnos",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 1",
+    "player_a": "Prog",
+    "player_b": "lassulus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 1",
+    "player_a": "Dr. Fent0nyl",
+    "player_b": "Kamatana",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 2",
+    "player_a": "Hartinator",
+    "player_b": "Prog",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 2",
+    "player_a": "PugMug",
+    "player_b": "Dr. Fent0nyl",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 2",
+    "player_a": "Wolvechen",
+    "player_b": "Olikus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 2",
+    "player_a": "Kimimaru",
+    "player_b": "Wookiee",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 2",
+    "player_a": "$tay in $chool",
+    "player_b": "lassulus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 2",
+    "player_a": "Bert",
+    "player_b": "Kamatana",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 2",
+    "player_a": "Wesker",
+    "player_b": "wanagnos",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 2",
+    "player_a": "DareDemon",
+    "player_b": "SAIKO",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 3",
+    "player_a": "PugMug",
+    "player_b": "Kimimaru",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 3",
+    "player_a": "Hartinator",
+    "player_b": "Wolvechen",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 3",
+    "player_a": "Wookiee",
+    "player_b": "Bert",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 3",
+    "player_a": "Wesker",
+    "player_b": "DareDemon",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 3",
+    "player_a": "Olikus",
+    "player_b": "Dr. Fent0nyl",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 3",
+    "player_a": "Prog",
+    "player_b": "$tay in $chool",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 3",
+    "player_a": "SAIKO",
+    "player_b": "Kamatana",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 3",
+    "player_a": "wanagnos",
+    "player_b": "lassulus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 4",
+    "player_a": "Wookiee",
+    "player_b": "Wolvechen",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 4",
+    "player_a": "Prog",
+    "player_b": "Wesker",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 4",
+    "player_a": "Bert",
+    "player_b": "SAIKO",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 4",
+    "player_a": "DareDemon",
+    "player_b": "$tay in $chool",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 4",
+    "player_a": "Dr. Fent0nyl",
+    "player_b": "wanagnos",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 4",
+    "player_a": "Kamatana",
+    "player_b": "lassulus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 4",
+    "player_a": "PugMug",
+    "player_b": "Hartinator",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 4",
+    "player_a": "Kimimaru",
+    "player_b": "Olikus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 5",
+    "player_a": "Wookiee",
+    "player_b": "PugMug",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 5",
+    "player_a": "Kimimaru",
+    "player_b": "Hartinator",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 5",
+    "player_a": "Prog",
+    "player_b": "Bert",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 5",
+    "player_a": "Wolvechen",
+    "player_b": "Dr. Fent0nyl",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 5",
+    "player_a": "Olikus",
+    "player_b": "Wesker",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 5",
+    "player_a": "DareDemon",
+    "player_b": "wanagnos",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 5",
+    "player_a": "$tay in $chool",
+    "player_b": "Kamatana",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 5",
+    "player_a": "SAIKO",
+    "player_b": "lassulus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 6",
+    "player_a": "Wookiee",
+    "player_b": "Hartinator",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 6",
+    "player_a": "PugMug",
+    "player_b": "Wolvechen",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 6",
+    "player_a": "Kimimaru",
+    "player_b": "Prog",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 6",
+    "player_a": "Olikus",
+    "player_b": "DareDemon",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 6",
+    "player_a": "Wesker",
+    "player_b": "Bert",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 6",
+    "player_a": "$tay in $chool",
+    "player_b": "SAIKO",
+    "score_a": 2,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 6",
+    "player_a": "wanagnos",
+    "player_b": "Kamatana",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 6",
+    "player_a": "Dr. Fent0nyl",
+    "player_b": "lassulus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 7",
+    "player_a": "PugMug",
+    "player_b": "Prog",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 7",
+    "player_a": "Wookiee",
+    "player_b": "$tay in $chool",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 7",
+    "player_a": "Olikus",
+    "player_b": "Hartinator",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 7",
+    "player_a": "Kimimaru",
+    "player_b": "Wesker",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 7",
+    "player_a": "Dr. Fent0nyl",
+    "player_b": "Bert",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 7",
+    "player_a": "SAIKO",
+    "player_b": "wanagnos",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 7",
+    "player_a": "Wolvechen",
+    "player_b": "Kamatana",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Swiss Round 7",
+    "player_a": "DareDemon",
+    "player_b": "lassulus",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Kimimaru",
+    "player_b": "lassulus",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Hartinator",
+    "player_b": "DareDemon",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Olikus",
+    "player_b": "Bert",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Wolvechen",
+    "player_b": "$tay in $chool",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Wookiee",
+    "player_b": "Kamatana",
+    "score_a": 2,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Prog",
+    "player_b": "SAIKO",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "PugMug",
+    "player_b": "wanagnos",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Round 1",
+    "player_a": "Dr. Fent0nyl",
+    "player_b": "Wesker",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Kimimaru",
+    "player_b": "Hartinator",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Wolvechen",
+    "player_b": "Olikus",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "Wookiee",
+    "player_b": "Prog",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Quarter-Final",
+    "player_a": "PugMug",
+    "player_b": "Dr. Fent0nyl",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "Wolvechen",
+    "player_b": "Kimimaru",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Winners Semi-Final",
+    "player_a": "PugMug",
+    "player_b": "Wookiee",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Winners Final",
+    "player_a": "PugMug",
+    "player_b": "Wolvechen",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Grand Final",
+    "player_a": "Kimimaru",
+    "player_b": "PugMug",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Grand Final Reset",
+    "player_a": "Kimimaru",
+    "player_b": "PugMug",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "DareDemon",
+    "player_b": "lassulus",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Bert",
+    "player_b": "$tay in $chool",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "SAIKO",
+    "player_b": "Kamatana",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 1",
+    "player_a": "Wesker",
+    "player_b": "wanagnos",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Dr. Fent0nyl",
+    "player_b": "DareDemon",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Bert",
+    "player_b": "Prog",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Olikus",
+    "player_b": "SAIKO",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 2",
+    "player_a": "Hartinator",
+    "player_b": "Wesker",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Hartinator",
+    "player_b": "Olikus",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Round 3",
+    "player_a": "Dr. Fent0nyl",
+    "player_b": "Bert",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "Kimimaru",
+    "player_b": "Dr. Fent0nyl",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  },
+  {
+    "round": "Losers Quarter-Final",
+    "player_a": "Hartinator",
+    "player_b": "Wookiee",
+    "score_a": 3,
+    "score_b": 1,
+    "vod": ""
+  },
+  {
+    "round": "Losers Semi-Final",
+    "player_a": "Kimimaru",
+    "player_b": "Hartinator",
+    "score_a": 3,
+    "score_b": 2,
+    "vod": ""
+  },
+  {
+    "round": "Losers Final",
+    "player_a": "Kimimaru",
+    "player_b": "Wolvechen",
+    "score_a": 3,
+    "score_b": 0,
+    "vod": ""
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "name": "Vwl Mvmnt II",
+  "id": "vwl-mvmnt-ii",
+  "date": "2026-11-21",
+  "location": "Toronto, Canada",
+  "entrant_count": 17,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/vwl-mvmnt-ii/event/smash-64-1v1",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "Janco", "place": 1 },
+    { "tag": "Andykins", "place": 2 },
+    { "tag": "Mr. Groovy", "place": 3 },
+    { "tag": "Cool Lime", "place": 4 },
+    { "tag": "Preston", "place": 5 },
+    { "tag": "sextc", "place": 5 },
+    { "tag": "Shears", "place": 7 },
+    { "tag": "Snorlax", "place": 7 },
+    { "tag": "=Vivid=", "place": 9 },
+    { "tag": "Whoopster", "place": 9 },
+    { "tag": "Halofactory", "place": 9 },
+    { "tag": "Skinny", "place": 9 },
+    { "tag": "Vidya James", "place": 13 },
+    { "tag": "Goosekhan", "place": 13 },
+    { "tag": "Martin_Z", "place": 13 },
+    { "tag": "BlackJesus", "place": 16 },
+    { "tag": "LG 194", "place": 16 }
+  ]
+}

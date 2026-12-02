@@ -1,0 +1,30 @@
+{
+  "name": "LAS Monthly #23",
+  "id": "las-monthly-23",
+  "date": "2026-11-04",
+  "location": "Hawthorne, CA",
+  "entrant_count": 16,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/fall-las-monthly-23-tray-day-norcal-invasion/event/smash-64-competitive-bracket",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "Hero Pie", "place": 1 },
+    { "tag": "blondie", "place": 2 },
+    { "tag": "derstuk", "place": 3 },
+    { "tag": "Schmerka Berl", "place": 4 },
+    { "tag": "MARV.v", "place": 5 },
+    { "tag": "Sicc1", "place": 5 },
+    { "tag": "D35", "place": 7 },
+    { "tag": "duncs", "place": 7 },
+    { "tag": "SOTO", "place": 9 },
+    { "tag": "Traydozer", "place": 9 },
+    { "tag": "Quhzk", "place": 9 },
+    { "tag": "Lalo", "place": 9 },
+    { "tag": "eddyspageddy", "place": 13 },
+    { "tag": "BARD", "place": 13 },
+    { "tag": "Aut0pilot", "place": 13 },
+    { "tag": "Broonz", "place": 13 }
+  ]
+}

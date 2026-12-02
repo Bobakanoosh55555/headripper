@@ -9,6 +9,11 @@
     "bracket": "https://www.start.gg/tournament/s-factor-x3/event/smash-bros-64-n64",
     "vod": "https://www.youtube.com/playlist?list=PLGcQuNLG8Ir8"
   },
+  "withdrawals": [
+    {"tag": "Potter", "pool": "Division 1 Pool E2"},
+    {"tag": "Tuatha", "pool": "Division 1 Pool E4"},
+    {"tag": "Mito", "pool": "Division 1 Pool E4"}
+  ],
   "placements": [
     { "tag": "Wizzrobe", "place": 1 },
     { "tag": "SuPeRbOoMfAn", "place": 2 },

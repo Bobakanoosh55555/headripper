@@ -1,0 +1,36 @@
+{
+  "name": "Retro Resurrection 5",
+  "id": "retro-resurrection-5",
+  "date": "2026-09-26",
+  "location": "Redfern, Australia",
+  "entrant_count": 22,
+  "rankings_eligible": true,
+  "links": {
+    "bracket": "https://www.start.gg/tournament/retro-resurrection-5/event/vanilla-singles",
+    "vod": ""
+  },
+  "placements": [
+    { "tag": "Dame Tamago", "place": 1 },
+    { "tag": "Jayden", "place": 2 },
+    { "tag": "Kirbo", "place": 3 },
+    { "tag": "Dino", "place": 4 },
+    { "tag": "Indefa", "place": 5 },
+    { "tag": "Kmart", "place": 5 },
+    { "tag": "Flanders", "place": 7 },
+    { "tag": "bloodykieren", "place": 7 },
+    { "tag": "Oats", "place": 9 },
+    { "tag": "phibzy", "place": 10 },
+    { "tag": "Paul", "place": 11 },
+    { "tag": "Dullahan", "place": 12 },
+    { "tag": "Abstract&Modern", "place": 13 },
+    { "tag": "Ethan", "place": 13 },
+    { "tag": "Fumi", "place": 15 },
+    { "tag": "Christian", "place": 15 },
+    { "tag": "Iaan", "place": 17 },
+    { "tag": "Ollie", "place": 18 },
+    { "tag": "Michael", "place": 19 },
+    { "tag": "Bastian", "place": 20 },
+    { "tag": "At", "place": 21 },
+    { "tag": "Jorge", "place": 22 }
+  ]
+}

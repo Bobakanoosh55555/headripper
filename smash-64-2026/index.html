@@ -690,6 +690,10 @@
     font-weight: 700;
   }
   .badge-red { background: var(--red-dim); color: #ff9090; }
+  .badge-prov { background: var(--bg3); color: var(--muted); border: 1px solid var(--border); margin-left: 6px; vertical-align: middle; }
+  .prov-note { font-size: 14px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+  .toggle-label { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; text-transform: none; letter-spacing: 0; }
+  .toggle-label input { accent-color: var(--red); cursor: pointer; }
 
   /* Set history rows in player modal */
   .set-row {
@@ -951,25 +955,23 @@
         <option value="0">All players</option>
         <option value="0.33">Medium+</option>
         <option value="0.66">High+</option>
-        <option value="0.9">Very high only</option>
+        <option value="0.85">Very high only</option>
       </select>
-      <span class="filter-label">Mode:</span>
+      <label class="filter-label toggle-label" title="Players who haven't yet attended 2 qualifying events (Supernova counts as 2). Shown with no official rank, rated only by their results against officially ranked players.">
+        <input type="checkbox" id="show-provisional" onchange="filterPlayers()"> Show provisional players
+      </label>
       <div class="tooltip-wrap">
-        <select class="filter-select" id="ratings-mode" onchange="switchRatingsMode()">
-          <option value="retroactive" selected>Retroactive</option>
-          <option value="sequential">Sequential</option>
-          <option value="whole-history">Whole-History</option>
-        </select>
+        <span class="filter-label">Methodology</span>
         <span class="tooltip-icon">?</span>
         <div class="tooltip-box">
-          <strong>Retroactive</strong>
-          Reprocesses all prior tournaments each time new data arrives, using full-season context to set initial rating. Early wins against players who later prove strong are valued accordingly. Leads to the value of wins changing retroactively over time. Recommended for end-of-season reference.
+          <strong>How ratings work</strong>
+          Every match of the season is rated together, with full hindsight: a win counts for as much as the opponent turned out to be worth, no matter when it happened. New players' ratings come entirely from their results, with no starting guess from where they placed.
           <hr class="tooltip-divider">
-          <strong>Sequential</strong>
-          Processes tournaments in order, using only information available at the time (though some effort is made to give 'new' players a rough initial rating). Each tournament's ratings are final once committed. More conservative — a win is only worth what the opponent was rated at that moment. More traditional means of ranking.
+          <strong>Official rankings</strong>
+          Require 2 qualifying events (Supernova counts as 2). Other players are provisional: hidden unless "Show provisional players" is on, and their shown rating is judged only by their results against officially ranked players (never higher than their real rating).
           <hr class="tooltip-divider">
-          <strong>Whole-History</strong>
-          Solves every match in the dataset jointly, instead of processing tournaments one at a time or seeding new players from a single event's placement. A new player's rating comes entirely from their real connections to the rest of the field. More resistant to one strong traveling player inflating an otherwise-isolated bracket — the tradeoff is it's the most computationally involved and least traditional of the three.
+          <strong>Adjustments</strong>
+          A loss still earns a little credit for competing (so attending more helps), and a DQ counts as half a loss. Supernova results count 1.5× as much as other events. Players who withdraw from a phase they qualified for forfeit the sets they skipped, each counted as a DQ. Rankings also add a signature-wins bonus: the more a player's best 3 wins were over higher-rated, officially ranked players, the bigger the bonus.
         </div>
       </div>
     </div>
@@ -1059,10 +1061,7 @@
 // ── Data ──────────────────────────────────────────────────────────────────
 
 let DB = {
-  ratings: null,             // currently active ratings
-  ratingsSequential: null,   // computed/ratings.json
-  ratingsRetroactive: null,  // computed/ratings-retroactive.json
-  ratingsWholeHistory: null, // computed/ratings-whole-history.json
+  ratings: null,             // computed/ratings-whole-history.json (the site's only mode)
   h2h: null,
   stats: null,
   players: null,
@@ -1087,17 +1086,12 @@ async function loadJSON(path) {
 
 async function init() {
   try {
-    [DB.ratingsSequential, DB.ratingsRetroactive, DB.ratingsWholeHistory, DB.h2h, DB.stats, DB.players] = await Promise.all([
-      loadJSON('computed/ratings.json'),
-      loadJSON('computed/ratings-retroactive.json'),
+    [DB.ratings, DB.h2h, DB.stats, DB.players] = await Promise.all([
       loadJSON('computed/ratings-whole-history.json'),
       loadJSON('computed/h2h.json'),
       loadJSON('computed/stats.json'),
       loadJSON('players.json'),
     ]);
-    // Default to retroactive
-    DB.ratings = DB.ratingsRetroactive;
-
     // Build alt index from players.json
     for (const p of DB.players) {
       altMap[p.tag.toLowerCase()] = p.tag;
@@ -1106,7 +1100,7 @@ async function init() {
       }
     }
 
-    // Build stat/rating maps, synced to the active (default) ratings mode
+    // Build stat/rating maps, synced to the Whole-History ratings
     syncStatsToActiveRatings();
 
     // Build H2H index
@@ -1144,13 +1138,13 @@ async function getSets(tid) {
   return DB.sets[tid];
 }
 
-// ── Ratings mode switch ──────────────────────────────────────────────────
+// ── Ratings sync ─────────────────────────────────────────────────────────
 
-// Rebuilds ratingMap from DB.ratings' latest snapshot and syncs DB.stats'
-// current_rank/current_rating/current_rd (and playerMap) to match. Used both
-// on initial load and on mode toggle, so the two are never out of sync — the
-// stats.json current_rank field is baked from the sequential ratings at
-// build time regardless of which mode the page defaults to.
+// Rebuilds ratingMap from DB.ratings' (Whole-History) latest snapshot and
+// syncs DB.stats' current_rank/current_rating/current_rd/peak_rating (and
+// playerMap) to match. Needed because stats.json's current/peak fields are
+// baked from the Sequential ratings at build time, which the site no longer
+// shows.
 function syncStatsToActiveRatings() {
   const latestSnap = DB.ratings.snapshots[DB.ratings.snapshots.length - 1];
   for (const r of latestSnap.ratings) {
@@ -1162,26 +1156,28 @@ function syncStatsToActiveRatings() {
     if (!activeTags.has(tag)) delete ratingMap[tag];
   }
 
+  // Peak rating across every Whole-History snapshot (stats.json's own
+  // peak_rating is sequential-only). Ties keep the earliest snapshot.
+  const peaks = {};
+  for (const snap of DB.ratings.snapshots) {
+    for (const r of snap.ratings) {
+      if (!peaks[r.tag] || r.rating > peaks[r.tag].rating) {
+        peaks[r.tag] = { rating: r.rating, after: snap.after };
+      }
+    }
+  }
+
   for (const s of DB.stats) {
     const r = ratingMap[s.tag];
     s.current_rating = r ? r.rating : null;
     s.current_rd     = r ? r.rd     : null;
     s.current_rank   = r ? r.rank   : null;
+    const pk = peaks[s.tag];
+    s.peak_rating       = pk ? pk.rating : null;
+    s.peak_rating_after = pk ? pk.after  : null;
   }
   DB.stats.sort((a, b) => (a.current_rank || 9999) - (b.current_rank || 9999));
   for (const s of DB.stats) { playerMap[s.tag] = s; }
-}
-
-function switchRatingsMode() {
-  const mode = document.getElementById('ratings-mode').value;
-  DB.ratings = mode === 'retroactive'   ? DB.ratingsRetroactive
-             : mode === 'whole-history' ? DB.ratingsWholeHistory
-             : DB.ratingsSequential;
-
-  syncStatsToActiveRatings();
-
-  renderPlayers();
-  renderH2HMatrix();
 }
 
 // ── Tab switching ─────────────────────────────────────────────────────────
@@ -1194,11 +1190,14 @@ function showTab(name) {
 }
 
 // ── Confidence helper ─────────────────────────────────────────────────────
-// RD ranges from ~107 (high confidence) to 350 (no data).
-// Confidence = 1 - (RD - minRD) / (350 - minRD)
+// Confidence = 1 - (RD - minRD) / (maxRD - minRD), clamped to 0..1.
+// Scale tuned so the labels below mean roughly: Very High (RD <= ~88) ≈ 3+
+// events, High (<= ~125) ≈ 2 events or one very long event, Medium (<= ~187)
+// ≈ a single event, Low = very little data. (A looser 100..350 scale used to
+// call almost everyone with 2+ events "Very High".)
 
 function confidenceScore(rd) {
-  const minRD = 100, maxRD = 350;
+  const minRD = 60, maxRD = 250;
   return Math.max(0, Math.min(1, 1 - (rd - minRD) / (maxRD - minRD)));
 }
 
@@ -1259,8 +1258,16 @@ function filterPlayers() {
     const rm = ratingMap[s.tag];
     const rd = rm ? rm.rd : 350;
     const conf = confidenceScore(rd);
-    return { ...s, rd, rating: rm ? rm.rating : null, rank: rm ? rm.rank : null, conf };
+    return { ...s, rd, rating: rm ? rm.rating : null, rank: rm ? rm.rank : null, conf,
+             provisional: rm ? !!rm.provisional : false };
   });
+
+  // Official rankings only include players with 2+ qualifying events
+  // (Supernova counts as 2). Everyone else is provisional/unranked and is
+  // hidden unless "Show provisional players" is ticked.
+  if (!document.getElementById('show-provisional').checked) {
+    list = list.filter(p => p.rank != null);
+  }
 
   // Filter by confidence
   list = list.filter(p => p.conf >= minConf);
@@ -1317,14 +1324,14 @@ function renderPlayersTable(list) {
     const conf = p.conf;
     const confPct = Math.round(conf * 100);
     const rColor = rankColor(p.rank);
-    const rankDisplay = p.rank ? `#${p.rank}` : '—';
-    const ratingDisplay = p.rating ? Math.round(p.rating) : '—';
+    const rankDisplay = p.rank ? `#${p.rank}` : '-';
+    const ratingDisplay = p.rating ? Math.round(p.rating) : '-';
     const winPct = p.sets_total ? Math.round(p.win_rate * 100) : 0;
 
     return `<tr class="clickable" onclick="openPlayer(this.dataset.tag)" data-tag="${htmlEsc(p.tag)}">
       <td class="rank-num" style="color:${rColor}">${rankDisplay}</td>
       <td>
-        <div class="player-tag">${p.tag}</div>
+        <div class="player-tag">${p.tag}${p.provisional ? '<span class="badge badge-prov" title="Needs 2 qualifying events (Supernova counts as 2). Rating shown is judged only by results against officially ranked players.">provisional</span>' : ''}</div>
         ${alts.length ? `<div class="player-alts">aka ${alts.join(', ')}</div>` : ''}
       </td>
       <td><span class="rating-val">${ratingDisplay}</span></td>
@@ -1359,8 +1366,8 @@ async function openPlayer(tag) {
   }
 
   const conf = rm ? confidenceScore(rm.rd) : 0;
-  const rankDisplay = s.current_rank ? `#${s.current_rank}` : '—';
-  const ratingDisplay = s.current_rating ? Math.round(s.current_rating) : '—';
+  const rankDisplay = s.current_rank ? `#${s.current_rank}` : '-';
+  const ratingDisplay = s.current_rating ? Math.round(s.current_rating) : '-';
   const alts = pm ? (pm.alternate_tags || []) : [];
 
   // H2H against other players (who have faced this player)
@@ -1406,6 +1413,8 @@ async function openPlayer(tag) {
       <div>
         <div class="player-hero-name">${tag}</div>
         ${alts.length ? `<div class="player-hero-alts">Also known as: ${alts.join(', ')}</div>` : ''}
+        ${rm && rm.signature_bonus >= 1 ? `<div class="prov-note">Includes a +${Math.round(rm.signature_bonus)} signature-wins bonus for beating higher-rated players.</div>` : ''}
+        ${rm && rm.provisional ? `<div class="prov-note"><span class="badge badge-prov" style="margin-left:0">provisional</span> Not officially ranked yet: needs 2 qualifying events (Supernova counts as 2). Until then, the rating shown is judged only by results against officially ranked players (full rating: ${Math.round(rm.raw_rating)}).</div>` : ''}
         <div style="margin-top:0.75rem; display:flex; gap:0.5rem; flex-wrap:wrap;">${linkBtns}</div>
       </div>
     </div>
@@ -1429,7 +1438,7 @@ async function openPlayer(tag) {
       </div>
       <div class="stat-cell">
         <div class="stat-label">Peak Rating</div>
-        <div class="stat-value">${s.peak_rating ? Math.round(s.peak_rating) : '—'}</div>
+        <div class="stat-value">${s.peak_rating ? Math.round(s.peak_rating) : '-'}</div>
       </div>
       <div class="stat-cell">
         <div class="stat-label">Events</div>
@@ -1471,25 +1480,28 @@ async function openPlayer(tag) {
     const raw = await getSets(tid);
     const wins = [], losses = [];
     const rowHtml = [];
+    let setCount = 0;  // excludes double no-shows, matching stats.json's sets_total
 
     for (const set of raw) {
       const ra = resolveTag(set.player_a);
       const rb = resolveTag(set.player_b);
       if (ra !== tag && rb !== tag) continue;
       const playerIsA = ra === tag;
-      const isDQ = set.score_a === 'DQ' || set.score_b === 'DQ';
+      const dq   = dqKind(set);
+      const isDQ = dq !== null;
       const opp  = playerIsA ? rb : ra;
+      if (dq !== 'double') setCount++;
 
       if (!isDQ) {
-        const oppRank = ratingMap[opp] ? ratingMap[opp].rank : 9999;
+        const oppRank = (ratingMap[opp] && ratingMap[opp].rank) || 9999;  // unranked/provisional sort last
         if (playerIsA) wins.push({ opp, rank: oppRank });
         else           losses.push({ opp, rank: oppRank });
       }
 
       let scoreStr, scoreClass;
       if (isDQ) {
-        const playerDQd = (playerIsA && set.score_a === 'DQ') || (!playerIsA && set.score_b === 'DQ');
-        scoreStr  = playerDQd ? 'DQ – W' : 'W – DQ';
+        const playerDQd = (playerIsA && dq === 'a') || (!playerIsA && dq === 'b');
+        scoreStr  = dq === 'double' ? 'DQ – DQ' : playerDQd ? 'DQ – W' : 'W – DQ';
         scoreClass = 'dq';
       } else {
         scoreStr  = playerIsA ? 'W' : 'L';
@@ -1529,7 +1541,7 @@ async function openPlayer(tag) {
         `<span class="h2h-caret">▸</span>` +
         `<span class="set-t-name">${tMeta ? tMeta.name : tid}</span>` +
         `<span class="h2h-record ${h2hClass(wins.length, losses.length)}">${wins.length}–${losses.length}</span>` +
-        `<span class="h2h-sets">${rowHtml.length} set${rowHtml.length !== 1 ? 's' : ''}</span>` +
+        `<span class="h2h-sets">${setCount} set${setCount !== 1 ? 's' : ''}</span>` +
         `<span class="set-t-date">${tMeta ? formatDate(tMeta.date) : ''}</span>` +
         `</div>` +
         `<div class="set-group-body" style="display:none">${rowHtml.join('')}</div>` +
@@ -1544,7 +1556,7 @@ async function openPlayer(tag) {
   );
 
   const makeChips = (arr, cls) => arr.map(({opp, rank, count}) =>
-    `<span class="result-chip ${cls}" onclick="event.stopPropagation(); openPlayer(this.dataset.tag)" data-tag="${htmlEsc(opp)}">#${rank} ${opp}${count > 1 ? ` (x${count})` : ''}</span>`
+    `<span class="result-chip ${cls}" onclick="event.stopPropagation(); openPlayer(this.dataset.tag)" data-tag="${htmlEsc(opp)}">${rank < 9999 ? '#' + rank : '-'} ${opp}${count > 1 ? ` (x${count})` : ''}</span>`
   ).join('');
 
   const tourRows = sortedTourHistory.map(t => {
@@ -1720,14 +1732,14 @@ function renderH2HMatrix() {
     return;
   }
 
-  // Sort by current rank in active ratings mode (unranked go last)
+  // Sort by current rank (unranked go last)
   const players = [...h2hSelected].sort((a, b) => {
-    const ra = ratingMap[a] ? ratingMap[a].rank : 9999;
-    const rb = ratingMap[b] ? ratingMap[b].rank : 9999;
+    const ra = (ratingMap[a] && ratingMap[a].rank) || 9999;
+    const rb = (ratingMap[b] && ratingMap[b].rank) || 9999;
     return ra - rb;
   });
 
-  const rankSpan = tag => ratingMap[tag]
+  const rankSpan = tag => (ratingMap[tag] && ratingMap[tag].rank)
     ? ` <span style="color:var(--muted);font-weight:400;font-size:13px;">#${ratingMap[tag].rank}</span>`
     : '';
 
@@ -1738,7 +1750,7 @@ function renderH2HMatrix() {
 
   for (const pa of players) {
     let cells = players.map(pb => {
-      if (pa === pb) return `<td class="self">—</td>`;
+      if (pa === pb) return `<td class="self">-</td>`;
       const key = [pa, pb].sort().join('|||');
       const entry = h2hIndex[key];
       if (!entry) return `<td class="no-data">–</td>`;
@@ -1818,19 +1830,21 @@ async function buildH2HGroupsHtml(pa, pb) {
     matchSets.sort((a, b) => roundOrder(b.round) - roundOrder(a.round));
 
     const rowsHtml = matchSets.map(s => {
-      const isDQ  = s.score_a === 'DQ' || s.score_b === 'DQ';
+      const dq    = dqKind(s);
+      const isDQ  = dq !== null;
       const ra    = resolveTag(s.player_a);
-      const winner = isDQ
-        ? (s.score_b === 'DQ' ? ra : resolveTag(s.player_b))
+      const winner = dq === 'double' ? '-'
+        : dq === 'a' ? resolveTag(s.player_b)
         : ra; // player_a is always winner in non-DQ sets
-      const isAWin = winner === pa;
-      const scoreStr = isDQ
-        ? (s.score_b === 'DQ' ? 'W – DQ' : 'DQ – W')
+      const winnerCls = dq === 'double' ? '' : (winner === pa ? 'is-a' : 'is-b');
+      const scoreStr = dq === 'double' ? 'DQ – DQ'
+        : dq === 'b' ? 'W – DQ'
+        : dq === 'a' ? 'DQ – W'
         : `${s.score_a} – ${s.score_b}`;
 
       return `<div class="h2h-detail-row${isDQ ? ' set-dq' : ''}">
         <div class="h2h-detail-round">${s.round}</div>
-        <div class="h2h-detail-winner ${isAWin ? 'is-a' : 'is-b'}">${winner}</div>
+        <div class="h2h-detail-winner ${winnerCls}">${winner}</div>
         <div class="h2h-detail-result">${scoreStr}</div>
       </div>`;
     }).join('');
@@ -1893,8 +1907,8 @@ async function openH2HDetail(pa, pb) {
 
   const rA = ratingMap[pa];
   const rB = ratingMap[pb];
-  const rankA = rA ? `<span style="color:var(--muted);font-weight:400;font-size:15px"> #${rA.rank}</span>` : '';
-  const rankB = rB ? `<span style="color:var(--muted);font-weight:400;font-size:15px"> #${rB.rank}</span>` : '';
+  const rankA = (rA && rA.rank) ? `<span style="color:var(--muted);font-weight:400;font-size:15px"> #${rA.rank}</span>` : '';
+  const rankB = (rB && rB.rank) ? `<span style="color:var(--muted);font-weight:400;font-size:15px"> #${rB.rank}</span>` : '';
 
   document.getElementById('h2h-detail-content').innerHTML = `
     <div class="h2h-detail-hero">
@@ -1996,6 +2010,18 @@ document.addEventListener('keydown', e => {
 
 function htmlEsc(str) {
   return (str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+// Classifies a set's forfeit status, mirroring compute_ratings.py's is_dq /
+// is_double_dq: null = real set, 'a' / 'b' = that side was DQ'd, 'double' =
+// neither player showed (both 'DQ', or an unreported 0-0 — a real Smash 64
+// set can never end 0-0).
+function dqKind(s) {
+  const sa = s.score_a, sb = s.score_b;
+  if ((sa === 'DQ' && sb === 'DQ') || (sa === 0 && sb === 0)) return 'double';
+  if (sa === 'DQ') return 'a';
+  if (sb === 'DQ') return 'b';
+  return null;
 }
 
 function resolveTag(tag) {
